@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:20:51+00:00",
+  "updatedAt": "2026-12-01T10:44:36+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -398,8 +398,8 @@
     },
     {
       "pmid": "42962755",
-      "title": "Reoperation Rates and Pain-Related Outcomes Following Hysterectomy in Pathologically Confirmed Endometriosis: Impact of Oophorectomy Status.",
-      "abstract": "To evaluate how oophorectomy during a hysterectomy for endometriosis impacts reoperation rates and pain-related healthcare services in a cohort of histopathologically confirmed endometriosis cases. In this population-based retrospective cohort study, we included 990 cases of pathologically confirmed endometriosis in people aged 19-50 years who underwent hysterectomy between 2001 and 2016. The primary outcome was reoperation, and secondary outcomes included physician visits as well as filling prescriptions for opioids, oral contraceptive pills (OCP), and endometriosis medications within the 3-12 months after surgery. Kaplan-Meier curves and Cox proportional hazards were used. Compared to hysterectomy with ovarian conservation, hysterectomy with oophorectomy was associated with lower rates of reoperations (19.2% for hysterectomy with ovarian conservation vs 13.2% for hysterectomy with unilateral salpingo-oophorectomy and 4.9% for hysterectomy with bilateral salpingo-oophorectomy; aHR= 0.56, 95%CI= (0.36-0.88) and aHR= 0.20, 95%CI= (0.12-0.35), respectively). Pelvic peritoneal adhesions, recurrence of endometriosis, and endometrioma were the most common reasons for reoperations. No differences were observed between ovarian conservation versus bilateral oophorectomy in terms of physician visits, as well as opioid, OCP, and endometriosis medication dispensations within three to 12 months after surgery. HRT was filled in only 67.2% of those who entered premature surgical menopause CONCLUSION: Undergoing hysterectomy with bilateral salpingo-oophorectomy resulted in a lower rate of reoperation in this cohort of pathologically confirmed endometriosis patients. However, the number of physician visits for endometriosis or pelvic pain, or the rate of pain medication prescriptions, did not suggest an improvement for those who underwent hysterectomy with bilateral salpingo-oophorectomy.",
+      "title": "Reoperation Rates and Pain-Related Outcomes following Hysterectomy in Pathologically Confirmed Endometriosis: Impact of Oophorectomy Status.",
+      "abstract": "This study aimed to evaluate how oophorectomy during a hysterectomy for endometriosis impacts reoperation rates and pain-related health care use in a cohort of patients with histopathologically confirmed endometriosis. In this population-based retrospective cohort study, we included 990 cases of pathologically confirmed endometriosis in people aged 19 to 50 years who underwent hysterectomy between 2001 and 2016. The primary outcome was reoperation, and secondary outcomes included physician visits and prescription fills for opioids, oral contraceptive pills, and endometriosis medications from 3 to 12 months after surgery. Kaplan-Meier curves and Cox proportional hazards models were used. Compared with hysterectomy with ovarian conservation, hysterectomy with oophorectomy was associated with lower rates of reoperation (19.2% for hysterectomy with ovarian conservation vs. 13.2% for hysterectomy with unilateral salpingo-oophorectomy and 4.9% for hysterectomy with bilateral salpingo-oophorectomy; adjusted hazard ratio 0.56; 95% CI 0.36-0.88 and adjusted hazard ratio 0.20; 95% CI 0.12-0.35, respectively). Pelvic peritoneal adhesions, recurrence of endometriosis, and endometrioma were the most common reasons for reoperation. No differences were observed between ovarian conservation and bilateral oophorectomy in physician visits or in opioid, oral contraceptive pills, and endometriosis medication dispensations within 3 to 12 months after surgery. Only 67.2% of patients who entered premature surgical menopause filled a hormone replacement therapy prescription. Undergoing hysterectomy with bilateral salpingo-oophorectomy resulted in a lower rate of reoperation in this cohort of patients with pathologically confirmed endometriosis. However, the number of physician visits for endometriosis or pelvic pain and the rate of pain medication prescriptions did not suggest an improvement among patients who underwent hysterectomy with bilateral salpingo-oophorectomy.",
       "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
       "issn": "2665-9867",
       "journalMetrics": {
@@ -955,6 +955,39 @@
         "Prevention",
         "Biomaterials",
         "Animal Study"
+      ]
+    },
+    {
+      "pmid": "43107978",
+      "title": "Preoperative ultrasound adhesion mapping and bladder localization for preventing secondary injuries in repeat cesarean sections: a single-center observational study.",
+      "abstract": "To characterize secondary injury types during cesarean section, analyze their etiologies, and evaluate the utility of preoperative ultrasonographic intra-abdominal adhesion mapping and bladder localization in patients undergoing repeated (two or more) cesarean sections. This single-center observational study included a retrospective case-control analysis (2010-2022) of 26 intraoperative secondary-injury cases and 58 matched controls, and a prospective observational cohort (May 2023-July 2024) of 220 women undergoing repeat (two or more) cesarean sections. The observation group received preoperative ultrasound assessment for adhesion mapping and bladder localization, while the control group received standard care. Outcomes included intraoperative indicators, neonatal Apgar scores, and secondary injury incidence. Secondary injuries included bladder injury, cervical laceration, and retroperitoneal hematoma. Multivariable analysis identified prior cesarean number and intrauterine adhesions as independent risk factors. The predictive model showed good performance (area under the curve = 0.80). The observation group had shorter incision-to-delivery time, reduced operative duration and blood loss, and higher Apgar scores (all probability values < 0.001), while secondary injury incidence did not differ significantly between groups (probability value = 0.408). Repeated cesarean sections and intrauterine adhesions (referring to adhesions within the uterine cavity) are independent risk factors for intraoperative secondary injury. Preoperative ultrasonographic adhesion mapping and bladder localization improve operative outcomes.",
+      "journal": "BMC pregnancy and childbirth",
+      "issn": "1471-2393",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Zhang J",
+        "Yang Y",
+        "Liu Y",
+        "Yan J"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "publicationDate": "2026 Sep 08",
+      "year": "2026",
+      "doi": "10.1186/s12884-026-09848-x",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43107978/",
+      "topics": [
+        "Prevention",
+        "Surgery",
+        "Clinical Study"
       ]
     },
     {
@@ -4311,33 +4344,6 @@
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41552273/",
       "topics": [
         "Surgery"
-      ]
-    },
-    {
-      "pmid": "41358395",
-      "title": "Correction to \"A Zwitterionic Hydrogel with Anti-Oxidative and Anti-Inflammatory Properties for the Prevention of Peritoneal Adhesion by Inhibiting Mesothelial-Mesenchymal Transition\".",
-      "abstract": "",
-      "journal": "Advanced healthcare materials",
-      "issn": "2192-2659",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [],
-      "publicationTypes": [
-        "Published Erratum"
-      ],
-      "publicationDate": "2026 Feb",
-      "year": "2026",
-      "doi": "10.1002/adhm.202502013",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41358395/",
-      "topics": [
-        "Prevention",
-        "Biomaterials",
-        "Mechanism"
       ]
     }
   ]
