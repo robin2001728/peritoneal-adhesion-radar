@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:44:36+00:00",
+  "updatedAt": "2026-12-02T17:22:02+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -913,6 +913,44 @@
       "topics": [
         "Prevention",
         "Biomaterials",
+        "Mechanism",
+        "Surgery",
+        "Animal Study"
+      ]
+    },
+    {
+      "pmid": "43120356",
+      "title": "USP7-mediated stabilization of Snail1 drives macrophage-to-myofibroblast transition and promotes postoperative peritoneal adhesions.",
+      "abstract": "Postoperative peritoneal adhesions (PPAs) are a common and serious complication following abdominal surgery. The key pathological basis is the excessive accumulation of myofibroblasts during adhesion formation. However, the cellular contributors to myofibroblasts accumulation and the regulatory mechanisms underlying this process remain poorly understood. A mouse model of PPAs was established, and cellular experiments using immortalized bone marrow-derived macrophages (iBMDM) were conducted to investigate the role and mechanism of macrophage-to-myofibroblast transition (MMT). Transcriptome sequencing, RNA interference, dual luciferase reporter assays, co-immunoprecipitation (Co-IP), and ubiquitination assays were performed to investigate the molecular mechanisms, which were further validated by pharmacological intervention. The findings showed a substantial population of macrophages exhibiting myofibroblast-like characteristics in adhesion tissues. TGF-β1 significantly induced MMT by activating Smad3 signaling. Mechanistically, Smad3 transcriptionally upregulates Usp7 expression, which further stabilizes Snail1 protein through deubiquitination. Knockdown of Usp7 significantly inhibited MMT in iBMDMs and decreased Snail1 protein stability, without affecting its mRNA expression. In vivo experiments showed that inhibiting Smad3 or USP7 significantly reduced adhesion formation. Additionally, the screened small-molecule USP7-interacting compound Olaparib disrupts the interaction between USP7 and Snail1, promotes ubiquitin-mediated degradation of Snail1, and alleviates adhesion in a dose-responsive manner in vivo. This study provides supportive evidence for the involvement of MMT in PPAs and identifies the TGF-β1/Smad3-USP7-Snail1 axis as a potential regulatory mechanism underlying this process. In addition, Olaparib was identified as a potential USP7-interacting compound capable of alleviating adhesions. The findings reveal that targeting USP7 may represent a promising strategy to prevent PPAs.",
+      "journal": "Molecular medicine (Cambridge, Mass.)",
+      "issn": "1528-3658",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Li G",
+        "Zhao S",
+        "Huo B",
+        "Li E",
+        "Cai L",
+        "Shen T",
+        "Jiang Z",
+        "Li X",
+        "Zhao P"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Sep 11",
+      "year": "2026",
+      "doi": "10.1186/s10020-026-01638-7",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43120356/",
+      "topics": [
+        "Prevention",
         "Mechanism",
         "Surgery",
         "Animal Study"
@@ -4312,38 +4350,6 @@
         "Biomaterials",
         "Mechanism",
         "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41552273",
-      "title": "Transabdominal ultrasound sliding sign for predicting intra-abdominal adhesions in repeat cesarean delivery: a prospective observational study from Vietnam.",
-      "abstract": "Intra-abdominal adhesions are a common complication in repeat cesarean sections and can increase surgical risks and operative time. The ultrasound sliding sign is a non-invasive technique that may help predict adhesions by assessing the movement of the uterus relative to surrounding structures, offering a safer alternative to traditional diagnostic methods. To evaluate the diagnostic accuracy of the transabdominal ultrasound sliding sign in predicting intra-abdominal adhesions and its association with maternal and neonatal outcomes in women undergoing repeat cesarean delivery in Vietnam. This prospective observational study was conducted at the Obstetrics and Gynecology Center of Hue Central Hospital from April 2022 to December 2024. The study included 400 pregnant women with a previous cesarean section scar who underwent elective repeat cesarean delivery at or beyond 28 weeks of gestation. The sliding sign was assessed using transabdominal ultrasound during the third trimester. Intra-abdominal adhesions were classified intraoperatively by blinded surgeons according to Nair's criteria as no (70.25%, 281/400), mild/moderate (13.25%,53/400), or severe (16.50%, 66/400) adhesions. A p-value of <.05 was considered statistically significant for all tests. The sliding sign showed strong diagnostic performance in predicting intra-abdominal adhesions. For adhesion, the area under the curve (AUC) was 79.29% (95% confidence interval [CI]: 73.91%-84.68%), sensitivity 68.91% (95% CI: 60.11-76.52), and specificity 89.68% (96% CI: 85.57-92.72). For severe adhesions, AUC was 83.48% (95% CI: 77.21-89.76), specificity was 89.68% (95% CI: 85.57-92.72) and the negative predictive value was 94.38% (95% CI: 91.96-96.80). The absence of the sliding sign was significantly more frequent in women with severe adhesions (51/66, 77.23%) compared to mild/moderate (31/53, 58.49%) and no adhesions (26/281, 10.32%) (p<.001). Operative time increasing with adhesion severity (p<.001). Intraoperative complications were infrequent but higher in adhesion group. Neonatal outcomes (birth weight, Apgar scores) showed no significant differences across groups (p=.605). Transabdominal ultrasound assessment of the sliding sign provides a reliable, non-invasive method of predicting intra-abdominal adhesions prior to repeat cesarean delivery and is particularly useful for excluding severe adhesions. Its use can improve preoperative risk stratification, reduce maternal surgical risks, and maintain positive neonatal outcomes.",
-      "journal": "AJOG global reports",
-      "issn": "2666-5778",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Vo HL",
-        "Le LH",
-        "Nguyen MP",
-        "Nguyen TTN",
-        "Le MT",
-        "Nguyen VQH"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb",
-      "year": "2026",
-      "doi": "10.1016/j.xagr.2025.100598",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41552273/",
-      "topics": [
-        "Surgery"
       ]
     }
   ]
