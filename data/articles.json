@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:22:02+00:00",
+  "updatedAt": "2026-12-03T21:27:36+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -146,6 +146,41 @@
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42472477/",
       "topics": [
         "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43125022",
+      "title": "Charge-Associated Interfacial Engineering of Bacterial Cellulose Films for Immunomodulatory Prevention of Postoperative Peritoneal Adhesions.",
+      "abstract": "Postoperative peritoneal adhesion (PPA) remains a common complication after abdominal surgery, driven by excessive inflammation and fibrotic remodeling. Here, oxidized bacterial cellulose (OBC) films with tunable charge-associated interfacial properties were prepared by 2,2,6,6-tetramethylpiperidine-1-oxyl (TEMPO)-mediated oxidation. Increasing carboxylation progressively regulated nanofibril arrangement, hydration behavior, and interfacial interactions, accompanied by increased mannose receptor CD206 and decreased inducible nitric oxide synthase (iNOS) expression in macrophages. Highly carboxylated OBC films with more negatively charged interfaces exhibited enhanced anti-inflammatory and anti-fibrotic effects associated with reduced mesothelial-to-mesenchymal transition, pathological angiogenesis, fibrin-collagen deposition, and pro-inflammatory cytokine levels. In a rat cecum-abdominal wall adhesion model, OBC film with the highest carboxyl content exhibited the lowest mean adhesion score among the tested formulations on postoperative day 14 (0.67 versus 4.50 in the untreated injury control) and promoted peritoneal repair. These results support charge-associated interfacial engineering as a promising strategy for integrating physical barrier function with immunomodulation in bacterial cellulose-based anti-adhesion materials.",
+      "journal": "Biomacromolecules",
+      "issn": "1526-4602",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Wang Z",
+        "Jiang Y",
+        "Li S",
+        "Hong L",
+        "Zhou J"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Nov 26",
+      "year": "2026",
+      "doi": "10.1021/acs.biomac.6c02126",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43125022/",
+      "topics": [
+        "Prevention",
+        "Biomaterials",
+        "Mechanism",
+        "Surgery",
+        "Animal Study"
       ]
     },
     {
@@ -4311,44 +4346,6 @@
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41643449/",
       "topics": [
         "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41622195",
-      "title": "Quercetin derived extracellular vesicles combined with ROS responsive hydrogel for diverse damaged tissues repair.",
-      "abstract": "Responsive hydrogels hold significant promises for precision biomaterial-based therapies and controlled drug delivery. However, persistent inflammatory mediators, the degenerative inflammatory microenvironment, and intrinsic immune responses to implanted scaffolds continue to impede their clinical translation. Here, we developed a reactive oxygen species (ROS)-responsive hydrogel (PVA-CS@HA) that functions as a smart delivery platform for quercetin-loaded kiwifruit extracellular vesicles (KEVs-Q). The hydrogel is cross-linked through a ROS-cleavable linker and selectively degrades within inflammatory microenvironments, simultaneously scavenging excessive ROS and enabling spatiotemporal release of KEVs-Q to regulate gene expression and restore immune homeostasis. This dual functionality couples the intrinsic immunomodulatory activity of plant-derived vesicles with the antioxidant and anti-inflammatory properties of quercetin, yielding synergistic therapeutic outcomes. Furthermore, the composite hydrogel exhibits excellent injectability, strong tissue adhesion, and tunable degradation kinetics, ensuring responsive delivery at pathological sites. Transcriptomic analysis identifies antioxidant gene activation, inflammatory suppression, NF-κB, TNF, and PI3K-Akt pathway modulation underlying its bioactivity. The hydrogel mitigated inflammation-driven fibroblast activation and enhanced tissue repair across multiple models. Through ROS-responsive scaffolding and loaded vesicle integration, it establishes an adaptive platform for dynamic immunomodulation. The PVA-CS@HKEVs-Q platform highlights a broadly applicable and clinically translatable strategy for inflammation-associated tissue repair, advancing next-generation regenerative therapies.",
-      "journal": "Journal of nanobiotechnology",
-      "issn": "1477-3155",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Pan X",
-        "Ding Y",
-        "Han H",
-        "Chen S",
-        "Liu H",
-        "Zhou H",
-        "Li C",
-        "Yang Z",
-        "Li G",
-        "Jin L"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb 01",
-      "year": "2026",
-      "doi": "10.1186/s12951-026-04074-1",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41622195/",
-      "topics": [
-        "Biomaterials",
-        "Mechanism",
         "Clinical Study"
       ]
     }
