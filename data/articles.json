@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:09:32+00:00",
+  "updatedAt": "2026-12-07T03:20:28+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -116,6 +116,37 @@
       ]
     },
     {
+      "pmid": "43142944",
+      "title": "Effects of oral, intraperitoneal, and combined administration of green tea extract on tissue responses associated with postoperative intra-abdominal adhesion formation in rats.",
+      "abstract": "This study aimed to compare the effects of oral, intraperitoneal, and combined administration of green tea extract on macroscopic adhesion severity and associated tissue responses in rats. Twenty-eight male Wistar rats were randomly allocated to four groups (n = 7): control (CON), intraperitoneal green tea extract (GTE-IP), oral green tea extract (GTE-PO), and combined treatment (GTE-IP+PO). Before abdominal closure, the GTE-IP and GTE-IP + PO groups received green tea extract intraperitoneally (15 mg/kg). From postoperative days 1-7, the GTE-PO and GTE-IP + PO groups received green tea extract orally (30 mg/kg once daily). Abdominal surface temperature was monitored thermographically. On day 8, macroscopic adhesions, histopathological changes, collagen-associated staining, and caspase-3, NF-κB, and TNF-α immunoreactivity were evaluated. Macroscopic adhesion scores did not differ among groups (P = 0.870) and were not correlated with abdominal surface temperature. Thermographic analysis revealed significant group and group-by-time effects (P = 0.013 and P = 0.014, respectively). Fibrosis, inflammation, and vascular proliferation scores differed among groups (P = 0.019, P < 0.001, and P = 0.007, respectively) and were lower in the GTE-IP + PO group than in the CON group. Inflammation was also lower in the GTE-IP + PO group than in both monotherapy groups. Caspase-3, NF-κB, and TNF-α immunoreactivity differed among groups (P < 0.001, P = 0.001, and P < 0.001, respectively). Descriptive Picro-Sirius Red findings indicated differences in collagen-associated staining. In conclusion, green tea extract modulated inflammatory and fibrotic tissue responses, with combined administration producing the broadest tissue-level effects. However, these changes were not accompanied by a significant reduction in macroscopic adhesion severity under the tested conditions by postoperative day 8.",
+      "journal": "Tissue & cell",
+      "issn": "1532-3072",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Kaya B",
+        "Yanmaz LE",
+        "Özmen Ö",
+        "Polat D"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 04",
+      "year": "2026",
+      "doi": "10.1016/j.tice.2026.104232",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43142944/",
+      "topics": [
+        "Mechanism",
+        "Animal Study"
+      ]
+    },
+    {
       "pmid": "42472477",
       "title": "miR-145-5p in predicting caesarean section postoperative complications in scarred uterus cases: a prospective cohort study.",
       "abstract": "To investigate whether serum micro (miR)-145-5p for postoperative complications in patients with scarred uterus undergoing caesarean section, suggesting its potential as an adjunctive molecular biomarker for clinical preoperative risk assessment. A total of 198 women were divided into high-expression and low-expression groups based on the mean relative serum miR-145-5p level. Pelvic floor function, vaginal microecology, and abdominal adhesion status were assessed, and postoperative complications were monitored. Spearman's rank correlation was used to analyse the correlation between miR-145-5p expression and scar scores, while Receiver operating characteristic (ROC) curves were employed to evaluate its predictive efficacy for complications. Serum miR-145-5p was negatively correlated with abdominal scar Patient-Observation Scar Assessment Scale (POSAS) scores. The level of miR-145-5p was lower in the moderate-to-severe pelvic floor dysfunction (PFD) group, vaginal microecological disorder group, abdominal adhesion group, and postoperative complication group compared with the corresponding control groups. ROC curve analysis showed that miR-145-5p had good predictive value for these complications. miR-145-5p is closely correlated with abdominal scar, PFD, vaginal microecological disorders, abdominal adhesions, and other postoperative complications in patients with scarred uterus after caesarean section, which may serve as a potential molecular biomarker for preoperative risk assessment.",
@@ -218,6 +249,40 @@
         "Biomaterials",
         "Mechanism",
         "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43140437",
+      "title": "Electroacupuncture attenuates endometriotic lesion progression through ER stress/PERK signaling and improves reproductive outcomes in mice.",
+      "abstract": "Endometriosis (EMs) is a chronic estrogen-dependent inflammatory disorder that is closely associated with pelvic pain, ectopic lesion progression, and impaired fertility. Although current therapies can alleviate symptoms, their long-term use is often limited by recurrence and undesirable effects on reproductive function. Electroacupuncture (EA), a non-pharmacological intervention with multi-target regulatory properties, has shown potential in reproductive medicine. However, its therapeutic effects and underlying mechanisms in EMs remain incompletely understood. This study aimed to evaluate the effects of EA on endometriotic lesion progression and reproductive impairment in a mouse model of EMs, with particular attention to the biological behavior of ectopic endometrial stromal cells (EESCs). A syngeneic mouse model of EMs was established by intraperitoneal implantation of endometrial fragments, followed by EA intervention. Ectopic lesion burden, histopathological alterations, peritoneal inflammatory cytokines, and reproductive outcomes were assessed. Primary EESCs were isolated for the evaluation of proliferation, apoptosis, and Ca2+-related fluorescence signals. In addition, in vivo pharmacological PERK inhibition, combined with Western blot analysis and functional assessments, was used to investigate the involvement of endoplasmic reticulum (ER) stress/PERK signaling. EA significantly reduced ectopic lesion burden and peritoneal adhesion scores, improved histopathological features of ectopic lesions, and decreased pro-inflammatory cytokine levels in the peritoneal microenvironment. EA also improved reproductive outcomes in EMs mice, as evidenced by a higher pregnancy rate, accompanied by increased granulosa cell Ki67 positivity in the analyzed antral follicles and increasedHOXA10 protein abundance in eutopic uterine tissue. In primary EESCs, EA inhibited abnormal proliferation and promoted apoptosis, accompanied by disturbances in cytosolic and mitochondrial Ca2+ homeostasis. ER stress/PERK pathway-related protein levels increased in both isolated EESCs and ectopic lesion tissues. PERK inhibition attenuated the signaling response, suppression of EESC proliferation, increase in apoptosis, and reduction in total ectopic lesion volume. EA reduced ectopic lesion burden and improved pregnancy rate in EMs mice. Functional inhibition experiments support a contribution of PERK signaling to the effects of EA on EESC survival and lesion burden. These findings provide experimental support for EA as a potential therapeutic strategy for endometriosis.",
+      "journal": "Frontiers in endocrinology",
+      "issn": "1664-2392",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Zhuang Y",
+        "Zan Y",
+        "Ma T",
+        "Li J",
+        "Xia L",
+        "Sa Y",
+        "Xia Y"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026",
+      "year": "2026",
+      "doi": "10.3389/fendo.2026.1969072",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43140437/",
+      "topics": [
+        "Mechanism",
+        "Animal Study"
       ]
     },
     {
@@ -4280,72 +4345,6 @@
         "Mechanism",
         "Surgery",
         "Animal Study",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41798429",
-      "title": "Non-surgical Management of Colon Perforation Due to Recurrence of Colon Cancer With Extraluminal Feces in a Patient With Massive Peritoneal Adhesions.",
-      "abstract": "Colon perforation with fecal peritonitis is usually fatal without prompt surgical intervention. We report the case of an 89-year-old woman with colon perforation and extraluminal feces who survived for 174 days without surgery in the presence of extensive postoperative peritoneal adhesions. The patient had previously undergone two abdominal surgeries for colorectal cancer, resulting in severe intra-abdominal adhesions. Despite radiological evidence of intraperitoneal free air and extraluminal feces, she was managed conservatively with antibiotics, morphine hydrochloride, supportive care, and close monitoring. This case suggests that, in carefully selected patients with marked peritoneal adhesions, non-operative management may warrant reconsideration as a potential therapeutic option for colon perforation before deeming that the condition is inoperable.",
-      "journal": "Cureus",
-      "issn": "2168-8184",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Toyoda T",
-        "Sakurai K",
-        "Muramatsu H",
-        "Hashizume Y"
-      ],
-      "publicationTypes": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb",
-      "year": "2026",
-      "doi": "10.7759/cureus.102997",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41798429/",
-      "topics": [
-        "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41643449",
-      "title": "Cranial-to-caudal approach in laparoscopic surgery for left-sided colon cancer: Longer specimens and higher lymph node yield.",
-      "abstract": "Medial-to-lateral (ML) approach is the standard technique in laparoscopic surgery for left-sided colon cancer. However, it can be technically challenging; such as in patients with intra-abdominal adhesions or during splenic flexure mobilization. To overcome these difficulties, we adopted a cranial-to-caudal (CC) approach as an alternative technique. This study aimed to compare the CC and ML approaches in terms of short-term clinical and mid-term oncological outcomes. Patients performed laparoscopic surgery for left-sided colon cancer between October 2018 and November 2022 were retrospectively analyzed. Patients were classified into two groups. The primary outcome was the length of the resected specimen. Secondary outcomes were pathological parameters, perioperative outcomes, recurrence-free survival (RFS) and overall survival (OS). Seventy-four patients were included (ML, n = 39; CC, n = 35). The CC group had longer specimen lengths compared with the ML group (32.9 ± 6.8 cm vs 28.9 ± 6.4 cm; p = 0.022), and longer proximal margin (11.8 ± 3.3 cm vs 9.9 ± 2.3 cm; p = 0.004). Lymph node yield was also higher in the CC group (26.4 ± 8.7 vs 22.3 ± 6.5; p = 0.033). On multivariable analysis, specimen length was independently associated with lymph node yield (β = 0.73; 95% CI, 0.47-1.20; p < 0.001). During a mean follow-up of 44 months, RFS (88.6% vs 89.7%; p = 0.84) and OS (88.6% vs 87.2%; p = 0.67) were similar between the groups. In laparoscopic surgery for left-sided colon cancer, the CC approach yielded longer resected specimens and more lymph node counts compared with the ML approach, but did not improve oncologic outcomes.",
-      "journal": "Surgical oncology",
-      "issn": "1879-3320",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Goksoy B",
-        "Ofluoglu CB",
-        "Azamat IF",
-        "Uzunyolcu G",
-        "Akkoyunlu SZ",
-        "Ozgur I",
-        "Ekiz F"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb",
-      "year": "2026",
-      "doi": "10.1016/j.suronc.2026.102354",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41643449/",
-      "topics": [
-        "Surgery",
         "Clinical Study"
       ]
     }
