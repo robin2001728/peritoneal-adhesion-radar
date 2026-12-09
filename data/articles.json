@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:36:14+00:00",
+  "updatedAt": "2026-12-09T06:38:40+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -392,6 +392,40 @@
         "Prevention",
         "Mechanism",
         "Animal Study",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43152149",
+      "title": "Acute Cecal Volvulus in an Adult With Intestinal Malrotation: A Case Report and Surgical Considerations.",
+      "abstract": "Cecal volvulus is an uncommon cause of intestinal obstruction that may present diagnostic and therapeutic challenges, particularly in adults with intestinal malrotation. We report the case of a 47-year-old male patient who presented with generalized abdominal pain, bilious vomiting, obstipation, and marked abdominal distension. Initial imaging was interpreted as severe coprostasis and intestinal distension. Following unsuccessful conservative management and clinical deterioration, reassessment of abdominopelvic computed tomography (CT) revealed marked cecal dilation and displacement into the left paracolic gutter, associated with proximal small bowel dilation and distal colonic decompression. Emergency exploratory laparotomy demonstrated a 360-degree cecal volvulus, abnormal colonic fixation and configuration consistent with intestinal malrotation, transmural necrosis of the cecum and proximal ascending colon, and dense intra-abdominal adhesions. Cecectomy, closure of the distal colonic stump, and Brooke-type end ileostomy were performed because of macroscopic bowel gangrene and intra-abdominal contamination. The patient remained clinically stable during the documented postoperative period, with a viable and functioning ileostomy. This case highlights the importance of careful CT assessment, recognition of abnormal intestinal anatomy, and individualized surgical management according to intraoperative macroscopic viability and findings.",
+      "journal": "Cureus",
+      "issn": "2168-8184",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Morales Acosta S",
+        "Marín Lavadores WA",
+        "Mendez Bacelis MJ",
+        "Castillo Castro KA",
+        "Sánchez Villalobos R",
+        "Maqueda Sánchez Y"
+      ],
+      "publicationTypes": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Nov",
+      "year": "2026",
+      "doi": "10.7759/cureus.119269",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43152149/",
+      "topics": [
+        "Surgery",
         "Clinical Study"
       ]
     },
@@ -4311,41 +4345,6 @@
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41751013/",
       "topics": [
         "Surgery"
-      ]
-    },
-    {
-      "pmid": "41752733",
-      "title": "The Effect of TISSEEL® on the Healing Process of Uterine Horn Reanastomosis in an Experimental Animal Model.",
-      "abstract": "Background and Objectives: Tubal reanastomosis is an alternative option for women seeking fertility after sterilization. Thus, anastomosis healing quality and peri-tubal adhesions play a crucial role. TISSEEL® fibrin sealant may enhance tissue repair and reduce foreign-body reaction. We evaluated the effect of TISSEEL®, used alone or with sutures, on anastomotic healing and adhesion formation in a rat uterine horn model. Materials and Methods: Thirty female Wistar rats were randomized to Suture, TISSEEL®, or Suture + TISSEEL® groups (n = 10 each). After bilateral uterine horn transection, reanastomosis was performed with sutures alone, fibrin sealant alone, or combined sutures and sealant. On postoperative day 14, reanastomosis segments were collected for blinded histologic assessment and evaluation of modified Ehrlich-Hunt score parameters (inflammation, fibrosis, neovascularization and collagen production). Intra-abdominal adhesions were also macroscopically assessed. Results: Two animals died perioperatively and 56 uterine horns were included in the final analysis (Suture n = 18, TISSEEL®n = 18, Suture + TISSEEL®n = 20). The distribution of inflammation and fibrosis severity grades, as assessed by the modified Ehrlich-Hunt scoring system, did not differ significantly between the study groups (p = 0.208 and p = 0.652, respectively). In contrast, high-grade neovascularization (grades 3-4) was more common in TISSEEL® groups (77.8% TISSEEL®, 80.0% Suture + TISSEEL®, 33.3% Suture, p = 0.004), while increased collagen deposition was also more common in the TISSEEL® groups (p = 0.011), after binary analysis. Severe adhesions were more common in the Suture group (66.7% vs. 11.1% in the TISSEEL® group and 30.0% in the Suture + TISSEEL® group, p = 0.037). Conclusions: TISSEEL®, alone or as an adjunct to sutures, improves neovascularization and collagen production and is associated with milder adhesions without increased inflammation or fibrosis. The use of fibrin sealant TISSEEL® may be a useful tool in tubal reconstructive surgery.",
-      "journal": "Medicina (Kaunas, Lithuania)",
-      "issn": "1648-9144",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Papageorgiou D",
-        "Pergialiotis V",
-        "Salakos N",
-        "Kykalos S",
-        "Goula K",
-        "Kontzoglou K"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb 06",
-      "year": "2026",
-      "doi": "10.3390/medicina62020333",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41752733/",
-      "topics": [
-        "Mechanism",
-        "Surgery",
-        "Animal Study",
-        "Clinical Study"
       ]
     }
   ]
