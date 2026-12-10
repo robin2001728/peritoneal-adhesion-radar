@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:38:40+00:00",
+  "updatedAt": "2026-12-10T10:19:24+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -116,6 +116,43 @@
       ]
     },
     {
+      "pmid": "43082405",
+      "title": "NIR-Activatable Implant Nanocoating: Spatiotemporally Controlled Drug Release, Photothermal Bactericidal Activity, and Peritoneal Adhesion Suppression.",
+      "abstract": "Bacteria readily colonize the surfaces of biomedical implant materials and form biofilms, leading to uncontrollable infections, which remain a critical clinical challenge to be resolved. Existing antibacterial coating strategies predominantly rely on unitary bactericidal mechanisms and rarely satisfy the simultaneous demand for antiadhesion capability, limiting their clinical applicability. Herein, we present a dual-functional PMCA coating that synergistically couples near-infrared (NIR) light-triggered on-demand drug release with durable antiadhesion performance. Mesoporous polydopamine nanoparticles (MPDAs) served as both carriers for chlorhexidine (CHX) and inherent photothermal transducers. CHX-loaded MPDAs were encapsulated with aldehyde functionalized hyaluronic acid (AHA) to construct core-shell nanoparticles, which were further anchored onto aminated polypropylene substrates. This design integrates bactericidal and antiadhesion functions into a single system. Under NIR irradiation, it can trigger drug release through the photothermal effect to achieve bacterial killing, while the outermost AHA layer provides durable resistance against intestinal adhesions via hydration and physical barrier effects. The inner MPDA serves as a CHX reservoir, enabling NIR-triggered drug release for bacterial killing. The outer AHA layer confers durable antiadhesion performance through physical barrier effects and hydration. This strategy synergistically combines photothermal-triggered drug release with hydration layer barrier effects, simultaneously addressing bacterial infection and postoperative intestinal adhesions, and offers a valuable reference for the development of biomedical implant materials.",
+      "journal": "ACS applied materials & interfaces",
+      "issn": "1944-8252",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Nan S",
+        "Liu Y",
+        "Feng J",
+        "Li H",
+        "Xie X",
+        "Li C",
+        "Hou G",
+        "Zhao YQ"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 09",
+      "year": "2026",
+      "doi": "10.1021/acsami.6c17833",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43082405/",
+      "topics": [
+        "Prevention",
+        "Biomaterials",
+        "Mechanism",
+        "Clinical Study"
+      ]
+    },
+    {
       "pmid": "43142944",
       "title": "Effects of oral, intraperitoneal, and combined administration of green tea extract on tissue responses associated with postoperative intra-abdominal adhesion formation in rats.",
       "abstract": "This study aimed to compare the effects of oral, intraperitoneal, and combined administration of green tea extract on macroscopic adhesion severity and associated tissue responses in rats. Twenty-eight male Wistar rats were randomly allocated to four groups (n = 7): control (CON), intraperitoneal green tea extract (GTE-IP), oral green tea extract (GTE-PO), and combined treatment (GTE-IP+PO). Before abdominal closure, the GTE-IP and GTE-IP + PO groups received green tea extract intraperitoneally (15 mg/kg). From postoperative days 1-7, the GTE-PO and GTE-IP + PO groups received green tea extract orally (30 mg/kg once daily). Abdominal surface temperature was monitored thermographically. On day 8, macroscopic adhesions, histopathological changes, collagen-associated staining, and caspase-3, NF-κB, and TNF-α immunoreactivity were evaluated. Macroscopic adhesion scores did not differ among groups (P = 0.870) and were not correlated with abdominal surface temperature. Thermographic analysis revealed significant group and group-by-time effects (P = 0.013 and P = 0.014, respectively). Fibrosis, inflammation, and vascular proliferation scores differed among groups (P = 0.019, P < 0.001, and P = 0.007, respectively) and were lower in the GTE-IP + PO group than in the CON group. Inflammation was also lower in the GTE-IP + PO group than in both monotherapy groups. Caspase-3, NF-κB, and TNF-α immunoreactivity differed among groups (P < 0.001, P = 0.001, and P < 0.001, respectively). Descriptive Picro-Sirius Red findings indicated differences in collagen-associated staining. In conclusion, green tea extract modulated inflammatory and fibrotic tissue responses, with combined administration producing the broadest tissue-level effects. However, these changes were not accompanied by a significant reduction in macroscopic adhesion severity under the tested conditions by postoperative day 8.",
@@ -212,43 +249,6 @@
         "Mechanism",
         "Surgery",
         "Animal Study"
-      ]
-    },
-    {
-      "pmid": "43082405",
-      "title": "NIR-Activatable Implant Nanocoating: Spatiotemporally Controlled Drug Release, Photothermal Bactericidal Activity, and Peritoneal Adhesion Suppression.",
-      "abstract": "Bacteria readily colonize the surfaces of biomedical implant materials and form biofilms, leading to uncontrollable infections, which remain a critical clinical challenge to be resolved. Existing antibacterial coating strategies predominantly rely on unitary bactericidal mechanisms and rarely satisfy the simultaneous demand for antiadhesion capability, limiting their clinical applicability. Herein, we present a dual-functional PMCA coating that synergistically couples near-infrared (NIR) light-triggered on-demand drug release with durable antiadhesion performance. Mesoporous polydopamine nanoparticles (MPDAs) served as both carriers for chlorhexidine (CHX) and inherent photothermal transducers. CHX-loaded MPDAs were encapsulated with aldehyde functionalized hyaluronic acid (AHA) to construct core-shell nanoparticles, which were further anchored onto aminated polypropylene substrates. This design integrates bactericidal and antiadhesion functions into a single system. Under NIR irradiation, it can trigger drug release through the photothermal effect to achieve bacterial killing, while the outermost AHA layer provides durable resistance against intestinal adhesions via hydration and physical barrier effects. The inner MPDA serves as a CHX reservoir, enabling NIR-triggered drug release for bacterial killing. The outer AHA layer confers durable antiadhesion performance through physical barrier effects and hydration. This strategy synergistically combines photothermal-triggered drug release with hydration layer barrier effects, simultaneously addressing bacterial infection and postoperative intestinal adhesions, and offers a valuable reference for the development of biomedical implant materials.",
-      "journal": "ACS applied materials & interfaces",
-      "issn": "1944-8252",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Nan S",
-        "Liu Y",
-        "Feng J",
-        "Li H",
-        "Xie X",
-        "Li C",
-        "Hou G",
-        "Zhao YQ"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Nov 25",
-      "year": "2026",
-      "doi": "10.1021/acsami.6c17833",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43082405/",
-      "topics": [
-        "Prevention",
-        "Biomaterials",
-        "Mechanism",
-        "Clinical Study"
       ]
     },
     {
