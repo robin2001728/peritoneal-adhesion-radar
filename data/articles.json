@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:19:24+00:00",
+  "updatedAt": "2026-12-11T11:30:56+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -116,6 +116,46 @@
       ]
     },
     {
+      "pmid": "43166575",
+      "title": "A Drug-Releasing Supramolecular Hydrogel Prevents Postoperative Adhesion by Modulating the Inflammatory and Oxidative Microenvironment.",
+      "abstract": "Postoperative peritoneal adhesions remain a major clinical challenge after abdominal surgery, frequently resulting in chronic pain, intestinal obstruction, infertility, and increased risks during reoperation. The practical applications of many current anti-adhesion materials are often limited due to their poor conformity to irregular wound surfaces, insufficient local retention, and inadequate regulation of the pathological microenvironment associated with adhesion formation. To address these challenges, we developed an injectable meloxicam-loaded folic acid/zinc supramolecular hydrogel (MX@Zn-FA) through a coordination-driven self-assembly strategy, aiming to integrate physical barrier function with local microenvironment modulation. The MX@Zn-FA hydrogel exhibited favorable injectability, self-healing capability, tissue adhesion, biodegradability, antifouling performance, and sustained drug-release behavior. In vitro studies showed that MX@Zn-FA effectively inhibited fibroblast migration, scavenged excessive reactive oxygen species (ROS), and promoted macrophage polarization toward a reparative phenotype. In a rat peritoneal adhesion model, MX@Zn-FA significantly reduced adhesion formation, alleviated inflammatory cell infiltration and collagen deposition, decreased tumor necrosis factor-alpha (TNF-α) and transforming growth factor-beta (TGF-β) levels, and improved fibrinolytic balance by regulating the expression of tissue plasminogen activator (t-PA) and plasminogen activator inhibitor-1 (PAI-1). Transcriptomic and molecular analyses further suggested that the therapeutic effects of MX@Zn-FA may be associated with activation of AMP-activated protein kinase/nuclear factor erythroid 2-related factor 2 (AMPK/Nrf2) signaling, thereby contributing to the attenuation of oxidative stress, inflammatory responses, and fibrotic remodeling in injured tissues. Overall, this work proposes a supramolecular hydrogel-based strategy for preventing postoperative peritoneal adhesions by combining local barrier protection, sustained drug delivery, and modulation of the inflammatory and oxidative microenvironment. STATEMENT OF SIGNIFICANCE: Postoperative peritoneal adhesions remain a major clinical problem, while conventional barrier materials mainly rely on passive physical isolation and provide limited regulation of the pathological microenvironment. This study develops an injectable meloxicam-loaded folic acid/zinc supramolecular hydrogel (MX@Zn-FA) that integrates conformable barrier protection with sustained local pharmacological intervention. Dynamic coordination within the hydrogel network enables injectability, self-healing, tissue adaptability, antifouling behavior, biodegradability, and prolonged meloxicam release. Beyond serving as a physical barrier, MX@Zn-FA actively regulates multiple processes involved in adhesion formation by reducing oxidative stress, modulating macrophage polarization, restoring fibrinolytic balance, and limiting fibrotic remodeling. Transcriptomic and molecular analyses further associate these therapeutic effects with AMPK/Nrf2-related antioxidant regulation and reduced inflammatory signaling. This work demonstrates how a coordination-assembled supramolecular biomaterial can couple structural adaptability with local drug delivery and microenvironmental regulation, providing a useful design strategy for next-generation anti-adhesion biomaterials.",
+      "journal": "Acta biomaterialia",
+      "issn": "1878-7568",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Hu D",
+        "Zhang HY",
+        "Tian LN",
+        "Deng J",
+        "Sheng P",
+        "Dong SD",
+        "Yang W",
+        "Wu ZY",
+        "Wu FG"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 10",
+      "year": "2026",
+      "doi": "10.1016/j.actbio.2026.12.027",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166575/",
+      "topics": [
+        "Prevention",
+        "Biomaterials",
+        "Mechanism",
+        "Surgery",
+        "Animal Study",
+        "Clinical Study"
+      ]
+    },
+    {
       "pmid": "43082405",
       "title": "NIR-Activatable Implant Nanocoating: Spatiotemporally Controlled Drug Release, Photothermal Bactericidal Activity, and Peritoneal Adhesion Suppression.",
       "abstract": "Bacteria readily colonize the surfaces of biomedical implant materials and form biofilms, leading to uncontrollable infections, which remain a critical clinical challenge to be resolved. Existing antibacterial coating strategies predominantly rely on unitary bactericidal mechanisms and rarely satisfy the simultaneous demand for antiadhesion capability, limiting their clinical applicability. Herein, we present a dual-functional PMCA coating that synergistically couples near-infrared (NIR) light-triggered on-demand drug release with durable antiadhesion performance. Mesoporous polydopamine nanoparticles (MPDAs) served as both carriers for chlorhexidine (CHX) and inherent photothermal transducers. CHX-loaded MPDAs were encapsulated with aldehyde functionalized hyaluronic acid (AHA) to construct core-shell nanoparticles, which were further anchored onto aminated polypropylene substrates. This design integrates bactericidal and antiadhesion functions into a single system. Under NIR irradiation, it can trigger drug release through the photothermal effect to achieve bacterial killing, while the outermost AHA layer provides durable resistance against intestinal adhesions via hydration and physical barrier effects. The inner MPDA serves as a CHX reservoir, enabling NIR-triggered drug release for bacterial killing. The outer AHA layer confers durable antiadhesion performance through physical barrier effects and hydration. This strategy synergistically combines photothermal-triggered drug release with hydration layer barrier effects, simultaneously addressing bacterial infection and postoperative intestinal adhesions, and offers a valuable reference for the development of biomedical implant materials.",
@@ -181,6 +221,45 @@
       "topics": [
         "Mechanism",
         "Animal Study"
+      ]
+    },
+    {
+      "pmid": "43040911",
+      "title": "Biofluid-Triggered Ferrocene-Hyaluronic Acid Hydrogel with Programmed Rigid-to-Flexible Transition for Synergistic Hemostasis and Postoperative Adhesion Prevention.",
+      "abstract": "Postoperative abdominal adhesions remain a common clinical challenge, often requiring reintervention due to the limitations of current preventive methods. In this study, we developed a ferrocene-conjugated hyaluronic acid (HA) copolymer (FH) that functions as a biofluid-triggered hemostatic patch with intrinsic anti-adhesion properties. Through systematic optimization of HA molecular weight and ferrocene grafting ratio, the FH (L1) formulation, prepared from 90 kDa HA with a 6.2% grafting ratio, was identified as the optimal candidate. Upon contact with biofluids, FH (L1) rapidly self-assembles into a mechanically robust hydrogel that seamlessly conforms to wound surfaces, achieving immediate suture-free hemostasis. The gel subsequently undergoes a programmed rigid-to-flexible transition during degradation, while its spatiotemporally controlled interfacial properties, characterized by balanced hydrophilic and hydrophobic domains, enable adequate tissue adhesion at the wound interface and resist non-specific protein deposition on the cavity-facing surface, thereby contributing to reduced postoperative adhesion formation. In vivo studies confirmed that FH (L1) promotes liver regeneration without eliciting foreign body reactions, benefiting from its excellent biocompatibility and appropriate degradation profile. This HA-based platform, integrating rapid hemostasis, timed barrier degradation, and good biosafety, represents a promising strategy for managing surgical hemorrhage and reducing the risk of postoperative adhesions.",
+      "journal": "Advanced healthcare materials",
+      "issn": "2192-2659",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Wang S",
+        "Li R",
+        "Zhang R",
+        "Ren X",
+        "Wang R",
+        "Du Y",
+        "Liu J",
+        "Yan X",
+        "Ye T",
+        "Wang S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec",
+      "year": "2026",
+      "doi": "10.1002/adhm.71986",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43040911/",
+      "topics": [
+        "Prevention",
+        "Biomaterials",
+        "Surgery",
+        "Clinical Study"
       ]
     },
     {
@@ -314,45 +393,6 @@
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43045146/",
       "topics": [
         "Prevention",
-        "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "43040911",
-      "title": "Biofluid-Triggered Ferrocene-Hyaluronic Acid Hydrogel with Programmed Rigid-to-Flexible Transition for Synergistic Hemostasis and Postoperative Adhesion Prevention.",
-      "abstract": "Postoperative abdominal adhesions remain a common clinical challenge, often requiring reintervention due to the limitations of current preventive methods. In this study, we developed a ferrocene-conjugated hyaluronic acid (HA) copolymer (FH) that functions as a biofluid-triggered hemostatic patch with intrinsic anti-adhesion properties. Through systematic optimization of HA molecular weight and ferrocene grafting ratio, the FH (L1) formulation, prepared from 90 kDa HA with a 6.2% grafting ratio, was identified as the optimal candidate. Upon contact with biofluids, FH (L1) rapidly self-assembles into a mechanically robust hydrogel that seamlessly conforms to wound surfaces, achieving immediate suture-free hemostasis. The gel subsequently undergoes a programmed rigid-to-flexible transition during degradation, while its spatiotemporally controlled interfacial properties, characterized by balanced hydrophilic and hydrophobic domains, enable adequate tissue adhesion at the wound interface and resist non-specific protein deposition on the cavity-facing surface, thereby contributing to reduced postoperative adhesion formation. In vivo studies confirmed that FH (L1) promotes liver regeneration without eliciting foreign body reactions, benefiting from its excellent biocompatibility and appropriate degradation profile. This HA-based platform, integrating rapid hemostasis, timed barrier degradation, and good biosafety, represents a promising strategy for managing surgical hemorrhage and reducing the risk of postoperative adhesions.",
-      "journal": "Advanced healthcare materials",
-      "issn": "2192-2659",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Wang S",
-        "Li R",
-        "Zhang R",
-        "Ren X",
-        "Wang R",
-        "Du Y",
-        "Liu J",
-        "Yan X",
-        "Ye T",
-        "Wang S"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Nov 16",
-      "year": "2026",
-      "doi": "10.1002/adhm.71986",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43040911/",
-      "topics": [
-        "Prevention",
-        "Biomaterials",
         "Surgery",
         "Clinical Study"
       ]
@@ -4275,74 +4315,6 @@
       "year": "2026",
       "doi": "10.3389/fsurg.2026.1720046",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41788353/",
-      "topics": [
-        "Surgery"
-      ]
-    },
-    {
-      "pmid": "41710804",
-      "title": "Evaluation of a Sprayable Hydrogel for Surgical Adhesion Prevention in Rat and Rabbit Models.",
-      "abstract": "To evaluate the effectiveness of a sprayable adhesion barrier in the prevention of postoperative adhesions. Established rat and rabbit models of abdominal adhesion formation were used to evaluate AeroVeil efficacy. First, 24 Sprague-Dawley rats were randomly assigned to untreated control, Seprafilm-treated, or AeroVeil-treated test groups. Defects were created on abdominal wall and cecum surfaces, with sutures around the injury perimeter to increase the likelihood of adhesion formation. Treated animals were sprayed with recommended AeroVeil dosing over both injured surfaces; a Seprafilm sheet was placed between the two injured surfaces; control animals received no treatment. Additionally, AeroVeil application was compared to untreated controls in 24 New Zealand White rabbits. The abdominal wall and cecum surfaces were abraded to induce adhesion formation. AeroVeil animals were treated with the recommended product dose over both injured tissue sites; control animals were closed without treatment. The incidence, extent, and severity of postoperative adhesion formation were measured by blinded veterinary surgeons at 7 or 28 days. In the rat model, control animals formed adhesions between the cecum and abdominal wall injury sites in 7 of 8 animals. Incidence of this primary adhesion significantly reduced (p < 0.05) to 1 of 8 in Seprafilm-treated animals and 0 of 7 in AeroVeil treated animals, with similarly significant reduction in the extent and severity scores. In the rabbit model, application of AeroVeil decreased the incidence of adhesion formation, with a statistically significant decrease in total adhesion score across all tissue groups. AeroVeil application reduced the incidence and severity of postoperative adhesion formation in two different animal models, with results in the rat model directly compared to an established clinical control (Seprafilm). These findings justify further investigation of AeroVeil in expanded animal models to facilitate clinical translation.",
-      "journal": "Medical devices (Auckland, N.Z.)",
-      "issn": "1179-1470",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Costella LA",
-        "Johnson K",
-        "Hassan R",
-        "Villani M",
-        "Villani R",
-        "Tison CK"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026",
-      "year": "2026",
-      "doi": "10.2147/MDER.S574967",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41710804/",
-      "topics": [
-        "Prevention",
-        "Biomaterials",
-        "Surgery",
-        "Animal Study",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41751013",
-      "title": "Short- and Long-Term Outcome of 71 Foals Undergoing Omphalectomy with Peritonealization of Arterial Stumps.",
-      "abstract": "Umbilical remnant disorders are common in neonatal foals and may require surgical intervention when complicated by infection or urinary involvement. Abdominal surgery in this population is often considered high risk, particularly due to postoperative complications and adhesion formation. The aim of this retrospective observational study was to evaluate the short- and long-term outcomes of foals undergoing omphalectomy with peritonealization of the umbilical arterial stumps. Medical records of foals younger than 30 days treated surgically between 2005 and 2025 were reviewed. Data regarding signalment, diagnosis, comorbidities, postoperative complications, and short-term survival were collected. Long-term follow-up was obtained by owner interview to assess post-discharge colic episodes and if they started their intended athletic activity. Seventy-one foals met the inclusion criteria. Overall, 83.1% survived to hospital discharge. Mortality was significantly associated with the presence of concurrent comorbidities and postoperative complications, but not with age or sex. Long-term follow-up was available for a subset of foals; post-discharge colic was reported in 6.4% of cases, with only one foal developing colic considered compatible with postoperative adhesions. Most foals with available follow-up successfully started their expected athletic activity. These findings suggest that omphalectomy with peritonealization of the umbilical arterial stumps is associated with favorable short- and long-term outcomes and may represent a safe surgical option in neonatal foals.",
-      "journal": "Animals : an open access journal from MDPI",
-      "issn": "2076-2615",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Ralletti MV",
-        "Meistro F",
-        "Rinnovati R",
-        "D'Angelo P",
-        "Mariella J",
-        "Spadari A"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb 10",
-      "year": "2026",
-      "doi": "10.3390/ani16040551",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41751013/",
       "topics": [
         "Surgery"
       ]
