@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:57:22+00:00",
+  "updatedAt": "2026-12-15T15:59:10+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -111,6 +111,113 @@
       "topics": [
         "Prevention",
         "Biomaterials",
+        "Animal Study",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43182008",
+      "title": "Standardized Comprehensive Adhesion Rating (SCAR) Score: Development of a Consensus-Based Intraoperative Assessment of Intra-Peritoneal Adhesive Disease.",
+      "abstract": "Intra-peritoneal adhesions contribute to substantial postoperative morbidity, yet heterogeneous scoring systems prevent standardized assessment and comparison of adhesion burden across surgical specialties. To address this gap, we developed the Standardized Comprehensive Adhesion Rating (SCAR) score informed by multidisciplinary expert consensus. A two-round modified Delphi process using the RAND/UCLA Appropriateness Method was conducted through the American College of Surgeons Surgical Adhesions Improvement Project in 2024. International multidisciplinary experts rated candidate scoring components for validity and feasibility using nine-point Likert scales, median ratings, and predefined disagreement criteria. Four subsequent focus groups refined instrument content and usability. Sixty experts completed round one and 50 completed round two (83% retention); 11 experts participated in focus groups. Of 17 initial components, 10 achieved consensus for validity and feasibility in round one. Four additional components were introduced; after round two, 13 of 21 components were considered valid and 14 feasible. Consensus-supported elements included regional anatomic distribution, adhesion extent, density, incision involvement, and adhesiolysis-associated injuries. The resulting SCAR instrument integrates three domains: patient characteristics, intraoperative evaluation, and surgical intervention. Standardized descriptors and region-based organization were incorporated to facilitate consistent documentation across specialties. The SCAR score provides a multidisciplinary, consensus-derived framework for standardized intraoperative assessment of intra-peritoneal adhesive disease. By addressing heterogeneity in existing scoring systems, it may facilitate cross-specialty documentation and comparison of adhesion-related research. Prospective evaluation of reliability, validity, feasibility, and clinical utility is required before routine clinical adoption.",
+      "journal": "Journal of the American College of Surgeons",
+      "issn": "1879-1190",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Huy TC",
+        "Christensen RR",
+        "Carmichael SP",
+        "Ko C",
+        "Maggard-Gibbons M",
+        "Russell TA"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 14",
+      "year": "2026",
+      "doi": "10.1097/XCS.0000000000002320",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43182008/",
+      "topics": [
+        "Prevention",
+        "Surgery",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43125022",
+      "title": "Charge-Associated Interfacial Engineering of Bacterial Cellulose Films for Immunomodulatory Prevention of Postoperative Peritoneal Adhesions.",
+      "abstract": "Postoperative peritoneal adhesion (PPA) remains a common complication after abdominal surgery, driven by excessive inflammation and fibrotic remodeling. Here, oxidized bacterial cellulose (OBC) films with tunable charge-associated interfacial properties were prepared by 2,2,6,6-tetramethylpiperidine-1-oxyl (TEMPO)-mediated oxidation. Increasing carboxylation progressively regulated nanofibril arrangement, hydration behavior, and interfacial interactions, accompanied by increased mannose receptor CD206 and decreased inducible nitric oxide synthase (iNOS) expression in macrophages. Highly carboxylated OBC films with more negatively charged interfaces exhibited enhanced anti-inflammatory and anti-fibrotic effects associated with reduced mesothelial-to-mesenchymal transition, pathological angiogenesis, fibrin-collagen deposition, and pro-inflammatory cytokine levels. In a rat cecum-abdominal wall adhesion model, OBC film with the highest carboxyl content exhibited the lowest mean adhesion score among the tested formulations on postoperative day 14 (0.67 versus 4.50 in the untreated injury control) and promoted peritoneal repair. These results support charge-associated interfacial engineering as a promising strategy for integrating physical barrier function with immunomodulation in bacterial cellulose-based anti-adhesion materials.",
+      "journal": "Biomacromolecules",
+      "issn": "1526-4602",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Wang Z",
+        "Jiang Y",
+        "Li S",
+        "Hong L",
+        "Zhou J"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 14",
+      "year": "2026",
+      "doi": "10.1021/acs.biomac.6c02126",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43125022/",
+      "topics": [
+        "Prevention",
+        "Biomaterials",
+        "Mechanism",
+        "Surgery",
+        "Animal Study"
+      ]
+    },
+    {
+      "pmid": "43009335",
+      "title": "On-Demand Fabrication of Nanofiber Mats with a Handheld Electrospinning Device for Flexible Postoperative Adhesion Barriers.",
+      "abstract": "Postoperative adhesions remain a major clinical challenge because currently available barrier materials often show limited conformability, insufficient mechanical robustness, and suboptimal performance under moist physiological conditions. Here, we investigated an on-demand strategy for the intraoperative fabrication of antiadhesion barriers using polyurethane dispersion (PUD) and poly(ethylene oxide) (PEO) nanofiber (NF) mats fabricated by a handheld electrospinning device. The physicochemical properties, mechanical performance, degradation behavior, and cytocompatibility of the fabricated NF mats were characterized in vitro. PUD NF mat had superior wet-state mechanical stability, slower degradation, and stronger inhibition of fibroblast migration. Meanwhile, both materials showed favorable cytocompatibility. Antiadhesion efficacy was evaluated in a rat peritoneal ischemic button model, with assessment of gross adhesion formation, histological findings, and immunohistochemical and immunofluorescence markers of α-smooth muscle actin (α-SMA), Ki67, and transforming growth factor-β1 (TGF-β1). In situ electrospun NF mats reduced postoperative adhesion formation relative to controls. PUD showed the greatest reduction in adhesion incidence, tenacity, and histological fibrosis. PUD NF mats demonstrated antiadhesion efficacy comparable to that of Mediclore. The rapid PEO dissolution limited sustained barrier function despite partial macroscopic benefit. A handheld electrospinning device as a portable platform designed for on-demand antiadhesion barrier fabrication was successfully developed. PUD NF mats were identified as a promising candidate for preventing postoperative adhesions.",
+      "journal": "ACS biomaterials science & engineering",
+      "issn": "2373-9878",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Kim SH",
+        "Kim YM",
+        "Park Y",
+        "Yang M",
+        "Jeong S",
+        "Kim DG",
+        "Jeong YI",
+        "Park JK",
+        "Park JH"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 14",
+      "year": "2026",
+      "doi": "10.1021/acsbiomaterials.6c01178",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43009335/",
+      "topics": [
+        "Prevention",
+        "Mechanism",
         "Animal Study",
         "Clinical Study"
       ]
@@ -296,41 +403,6 @@
       ]
     },
     {
-      "pmid": "43125022",
-      "title": "Charge-Associated Interfacial Engineering of Bacterial Cellulose Films for Immunomodulatory Prevention of Postoperative Peritoneal Adhesions.",
-      "abstract": "Postoperative peritoneal adhesion (PPA) remains a common complication after abdominal surgery, driven by excessive inflammation and fibrotic remodeling. Here, oxidized bacterial cellulose (OBC) films with tunable charge-associated interfacial properties were prepared by 2,2,6,6-tetramethylpiperidine-1-oxyl (TEMPO)-mediated oxidation. Increasing carboxylation progressively regulated nanofibril arrangement, hydration behavior, and interfacial interactions, accompanied by increased mannose receptor CD206 and decreased inducible nitric oxide synthase (iNOS) expression in macrophages. Highly carboxylated OBC films with more negatively charged interfaces exhibited enhanced anti-inflammatory and anti-fibrotic effects associated with reduced mesothelial-to-mesenchymal transition, pathological angiogenesis, fibrin-collagen deposition, and pro-inflammatory cytokine levels. In a rat cecum-abdominal wall adhesion model, OBC film with the highest carboxyl content exhibited the lowest mean adhesion score among the tested formulations on postoperative day 14 (0.67 versus 4.50 in the untreated injury control) and promoted peritoneal repair. These results support charge-associated interfacial engineering as a promising strategy for integrating physical barrier function with immunomodulation in bacterial cellulose-based anti-adhesion materials.",
-      "journal": "Biomacromolecules",
-      "issn": "1526-4602",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Wang Z",
-        "Jiang Y",
-        "Li S",
-        "Hong L",
-        "Zhou J"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Nov 26",
-      "year": "2026",
-      "doi": "10.1021/acs.biomac.6c02126",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43125022/",
-      "topics": [
-        "Prevention",
-        "Biomaterials",
-        "Mechanism",
-        "Surgery",
-        "Animal Study"
-      ]
-    },
-    {
       "pmid": "43140437",
       "title": "Electroacupuncture attenuates endometriotic lesion progression through ER stress/PERK signaling and improves reproductive outcomes in mice.",
       "abstract": "Endometriosis (EMs) is a chronic estrogen-dependent inflammatory disorder that is closely associated with pelvic pain, ectopic lesion progression, and impaired fertility. Although current therapies can alleviate symptoms, their long-term use is often limited by recurrence and undesirable effects on reproductive function. Electroacupuncture (EA), a non-pharmacological intervention with multi-target regulatory properties, has shown potential in reproductive medicine. However, its therapeutic effects and underlying mechanisms in EMs remain incompletely understood. This study aimed to evaluate the effects of EA on endometriotic lesion progression and reproductive impairment in a mouse model of EMs, with particular attention to the biological behavior of ectopic endometrial stromal cells (EESCs). A syngeneic mouse model of EMs was established by intraperitoneal implantation of endometrial fragments, followed by EA intervention. Ectopic lesion burden, histopathological alterations, peritoneal inflammatory cytokines, and reproductive outcomes were assessed. Primary EESCs were isolated for the evaluation of proliferation, apoptosis, and Ca2+-related fluorescence signals. In addition, in vivo pharmacological PERK inhibition, combined with Western blot analysis and functional assessments, was used to investigate the involvement of endoplasmic reticulum (ER) stress/PERK signaling. EA significantly reduced ectopic lesion burden and peritoneal adhesion scores, improved histopathological features of ectopic lesions, and decreased pro-inflammatory cytokine levels in the peritoneal microenvironment. EA also improved reproductive outcomes in EMs mice, as evidenced by a higher pregnancy rate, accompanied by increased granulosa cell Ki67 positivity in the analyzed antral follicles and increasedHOXA10 protein abundance in eutopic uterine tissue. In primary EESCs, EA inhibited abnormal proliferation and promoted apoptosis, accompanied by disturbances in cytosolic and mitochondrial Ca2+ homeostasis. ER stress/PERK pathway-related protein levels increased in both isolated EESCs and ectopic lesion tissues. PERK inhibition attenuated the signaling response, suppression of EESC proliferation, increase in apoptosis, and reduction in total ectopic lesion volume. EA reduced ectopic lesion burden and improved pregnancy rate in EMs mice. Functional inhibition experiments support a contribution of PERK signaling to the effects of EA on EESC survival and lesion burden. These findings provide experimental support for EA as a potential therapeutic strategy for endometriosis.",
@@ -394,44 +466,6 @@
       "topics": [
         "Prevention",
         "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "43009335",
-      "title": "On-Demand Fabrication of Nanofiber Mats with a Handheld Electrospinning Device for Flexible Postoperative Adhesion Barriers.",
-      "abstract": "Postoperative adhesions remain a major clinical challenge because currently available barrier materials often show limited conformability, insufficient mechanical robustness, and suboptimal performance under moist physiological conditions. Here, we investigated an on-demand strategy for the intraoperative fabrication of antiadhesion barriers using polyurethane dispersion (PUD) and poly(ethylene oxide) (PEO) nanofiber (NF) mats fabricated by a handheld electrospinning device. The physicochemical properties, mechanical performance, degradation behavior, and cytocompatibility of the fabricated NF mats were characterized in vitro. PUD NF mat had superior wet-state mechanical stability, slower degradation, and stronger inhibition of fibroblast migration. Meanwhile, both materials showed favorable cytocompatibility. Antiadhesion efficacy was evaluated in a rat peritoneal ischemic button model, with assessment of gross adhesion formation, histological findings, and immunohistochemical and immunofluorescence markers of α-smooth muscle actin (α-SMA), Ki67, and transforming growth factor-β1 (TGF-β1). In situ electrospun NF mats reduced postoperative adhesion formation relative to controls. PUD showed the greatest reduction in adhesion incidence, tenacity, and histological fibrosis. PUD NF mats demonstrated antiadhesion efficacy comparable to that of Mediclore. The rapid PEO dissolution limited sustained barrier function despite partial macroscopic benefit. A handheld electrospinning device as a portable platform designed for on-demand antiadhesion barrier fabrication was successfully developed. PUD NF mats were identified as a promising candidate for preventing postoperative adhesions.",
-      "journal": "ACS biomaterials science & engineering",
-      "issn": "2373-9878",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Kim SH",
-        "Kim YM",
-        "Park Y",
-        "Yang M",
-        "Jeong S",
-        "Kim DG",
-        "Jeong YI",
-        "Park JK",
-        "Park JH"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Nov 10",
-      "year": "2026",
-      "doi": "10.1021/acsbiomaterials.6c01178",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43009335/",
-      "topics": [
-        "Prevention",
-        "Mechanism",
-        "Animal Study",
         "Clinical Study"
       ]
     },
@@ -4285,38 +4319,6 @@
       "topics": [
         "Prevention",
         "Mechanism"
-      ]
-    },
-    {
-      "pmid": "41788353",
-      "title": "Single-port flexible endoscopic enterolysis under the guidance of electromagnetic navigation in a hypochlorite-induced abdominal adhesions pig model.",
-      "abstract": "Small bowel obstruction (SBO) usually resolves with medical therapy but requires surgery, preferentially under the guidance of laparoscopy. We performed single-port flexible endoscopic enterolysis for abdominal adhesions under the guidance of dual-channel electromagnetic navigation technology and evaluated the feasibility and safety of this method in a pig model. Hypochlorite-induced abdominal adhesions was induced in 8 pigs. A long gastric tube with a magnetic navigation wire (sensor 1) was inserted into the distal end of the small intestine. The electromagnetic signal emitter was activated, and a second magnetic navigation wire (sensor 2) was continuously adjusted on the abdominal surface to obtain the two coordinates closest to the incised skin. The trocar was placed, and pneumoperitoneum was established. An endoscope with a second wire was placed through the trocar, and diagnostic intraperitoneal endoscopy was performed. The fibrotic bands and peritoneal congestion were observed, and the fibrous bands were dissected with a Dual knife. Abdominal adhesions model was evaluated. One case experienced intraoperative bleeding because the small mesenteric artery was damaged. Both the peritoneum and operating space were sufficiently visible in all cases except one, in which intestinal inflation significantly affected visibility. Seven of 8 (87.5%) of fibrous bands were successfully dissected. The total procedure duration was 48 (35-60) mins. Compared with that in the hypochlorite-induced abdominal adhesions model, weight gain was 6 (4-9) kg. Flexible endoscopy adhesiolysis under the guidance of electromagnetic navigation for abdominal adhesions is comparatively safe and feasible.",
-      "journal": "Frontiers in surgery",
-      "issn": "2296-875X",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Tang A",
-        "Shen W",
-        "Xu Y",
-        "Ma C",
-        "Xu Z",
-        "Liu Y"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026",
-      "year": "2026",
-      "doi": "10.3389/fsurg.2026.1720046",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41788353/",
-      "topics": [
-        "Surgery"
       ]
     }
   ]
