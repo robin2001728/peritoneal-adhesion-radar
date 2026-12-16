@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:59:10+00:00",
+  "updatedAt": "2026-12-16T09:47:06+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -259,6 +259,38 @@
         "Mechanism",
         "Surgery",
         "Animal Study",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43192304",
+      "title": "Transabdominal sliding sign for the prediction of intra-abdominal adhesions at repeat cesarean section: A systematic review and meta-analysis stratified by the definition of the target condition.",
+      "abstract": "With repeat cesarean delivery rates continuing to rise worldwide, the identification of antepartum risk factors for complicated cesarean births is of considerable clinical interest. To estimate the accuracy of the transabdominal ultrasound sliding sign (SS) for predicting intra-abdominal adhesions before repeat cesarean section (CS), and to determine whether accuracy depends on how the target condition is defined. We searched MEDLINE, Embase, Scopus, CENTRAL and LILACS, two trial registers and the reference lists of included studies and previous reviews without language restriction. Studies reporting a 2 × 2 table for the transabdominal SS against intraoperative adhesion assessment in women undergoing repeat CS were eligible. Two reviewers screened records and extracted data in duplicate; 2 × 2 tables were reconstructed from raw counts. Risk of bias was assessed with QUADAS-2. Summary sensitivity and specificity were obtained from a bivariate random-effects model (Reitsma); diagnostic odds ratios (DOR) were pooled by DerSimonian-Laird. Studies were stratified a priori by the definition of the target condition. Fourteen studies (2852 women) were meta-analysed. Summary sensitivity was 73.5% (95% CI 63.3-81.7) and specificity 87.8% (82.2-91.8); positive and negative likelihood ratios were 6.02 (4.05-8.93) and 0.30 (0.21-0.43); DOR 21.8 (10.9-43.6). Heterogeneity was substantial (I2 82% / 91%) and 95% prediction intervals were wide (sensitivity 32-94%, specificity 56-98%). Specificity differed significantly across target definitions - 94.2% (92.4-95.6) for severe adhesions, 88.0% (83.2-91.5) for moderate-or-worse, 76.7% (55.5-89.7) for any adhesion (Q = 11.96, df = 2, p = 0.0025) - whereas sensitivity did not (72-76%, p = 0.98). Within the severe-adhesion subgroup specificity was homogeneous (I2 = 0%). In the two studies reporting two thresholds within the same cohort, raising the threshold reduced specificity, indicating that the between-study gradient cannot be attributed solely to the threshold definition. The SS is a moderately sensitive and reasonably specific bedside predictor of adhesions before repeat CS. Its specificity is highest and most consistent when the target is restricted to severe adhesions. Accuracy estimates from studies using broader definitions are not interchangeable. Within-study and between-study threshold comparisons diverge, indicating that target definition is confounded with other inter-cohort differences.",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "issn": "1872-7654",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Mappa I",
+        "Derme M",
+        "Maruotti GM",
+        "D'Antonio F",
+        "Rizzo G"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "publicationDate": "2026 Dec 09",
+      "year": "2026",
+      "doi": "10.1016/j.ejogrb.2026.115589",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43192304/",
+      "topics": [
         "Clinical Study"
       ]
     },
@@ -4285,40 +4317,6 @@
       "topics": [
         "Surgery",
         "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41828423",
-      "title": "The Role of NF-κB in Peritoneal Fibrosis and Adhesion in Humans and Animals: A Systematic Review.",
-      "abstract": "Peritoneal fibrosis is a consequence of peritoneal dialysis, initiated by an inflammatory response in the peritoneum, whereas peritoneal adhesions represent intra-abdominal post-inflammatory complications. Given that the nuclear factor kappa B (NF-κB) signaling pathway plays a central role in inflammation, this systematic review aims to compile research findings on the role of NF-κB in peritoneal fibrosis and adhesions. Following the PRISMA 2020 guidelines, literature searches were conducted in PubMed, Scopus, and Web of Knowledge. Inclusion criteria covered research articles investigating NF-κB in peritoneal fibrosis and adhesions. Selected studies were categorized based on NF-κB-mediated regulation and NF-κB-targeted therapies. To date, the role of NF-κB in peritoneal fibrosis and adhesions has been described in 39 publications: 29 on fibrosis, 9 on adhesions, and 1 addressing both conditions. NF-κB activation was reported in human and animal studies, both in vitro and in vivo, in response to stimuli such as high glucose, inflammatory cytokines, growth factor, bacteria, and irritants. This activation led to upregulation of specific inflammatory, mesothelial-to-mesenchymal transition, fibrosis, and angiogenesis markers. All 21 therapeutic studies demonstrated inhibition of NF-κB activity and downregulation of related molecular markers-15 in fibrosis and 6 in adhesions. Controlling NF-κB activity in the peritoneal mesothelium may be beneficial in managing peritoneal dialysis and preventing peritoneal post-inflammatory complications.",
-      "journal": "International journal of molecular sciences",
-      "issn": "1422-0067",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Jasiński T",
-        "Kozłowska N",
-        "Zdrojkowski Ł",
-        "Bręborowicz A",
-        "Rey B",
-        "Domino M"
-      ],
-      "publicationTypes": [
-        "Systematic Review",
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Feb 26",
-      "year": "2026",
-      "doi": "10.3390/ijms27052199",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41828423/",
-      "topics": [
-        "Prevention",
-        "Mechanism"
       ]
     }
   ]
