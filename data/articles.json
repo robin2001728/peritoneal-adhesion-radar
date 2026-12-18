@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:16:21+00:00",
+  "updatedAt": "2026-12-18T01:26:05+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -113,6 +113,43 @@
         "Biomaterials",
         "Animal Study",
         "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43198631",
+      "title": "Modular Cyclodextrin Hydrogels Harness Hofmeister Effect for Body Fluid-Triggered Shrinkage to Promote Repair and Anti-Adhesion.",
+      "abstract": "Natural polymer hydrogels exhibit good biocompatibility and structurally analogous to the extracellular matrix, but suffer from limited loading capacity for hydrophobic drugs and a pronounced tendency to swell in physiological fluids, causing tissue compression and impaired repair. Existing shrinkable hydrogels rely on thermal stimuli with limited in vivo applicability and poor replicability across natural polymer backbones. To address these issues, cyclodextrin was modularly grafted onto natural polymer backbones via amide bonds, creating a hydrogel platform with body fluid-triggered shrinkage. Using methacrylated hyaluronate (HAMA) as a model, cyclodextrin-grafted HAMACD achieved a shrinkage ratio of 26.33% after 24 h in PBS, whereas unmodified HAMA swelled by 10.55%. Mechanistic studies combining swelling kinetics and molecular dynamics simulations reveal that cyclodextrin grafting enhances the Hofmeister effect, converting swelling into controllable shrinkage. This shrinkage relieves tissue compression, aiding repair and anti-adhesion. Additionally, the hydrophobic cyclodextrin cavity enables efficient drug loading: HAMACD showed an ∼15.9-fold increase in loading efficiency for a model hydrophobic drug. Loading emodin further imparts antibacterial and anti-inflammatory functions. In vivo, the hydrogel effectively inhibited adhesion and accelerated wound healing in rat abdominal adhesion and infected wound models. This amide-bond-based modular grafting strategy proved versatile on chitosan, sodium alginate and gelatin backbones. This work offers a simple, universal design for functional hydrogels in complex body fluids. STATEMENT OF SIGNIFICANCE: Natural polymer hydrogels are widely employed in tissue repair but have long been hindered by two persistent challenges: tissue compression due to swelling and low loading capacity for hydrophobic drugs. To address these issues, we developed a modular cyclodextrin grafting strategy. Through amidation chemistry, cyclodextrin derivatives are covalently conjugated to various natural polymer backbones (e.g., sodium hyaluronate, chitosan, sodium alginate), yielding a hydrogel platform that exhibits both controllable shrinkage upon contact with body fluids and efficient hydrophobic drug loading. This strategy is applicable across multiple natural polymer systems, demonstrating versatile modular design and broad applicability.",
+      "journal": "Acta biomaterialia",
+      "issn": "1878-7568",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Zeng L",
+        "Hu Z",
+        "Wei W",
+        "Xu Y",
+        "Kang H",
+        "Zhang Z",
+        "Gao S",
+        "Zhang J",
+        "Dai H"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 16",
+      "year": "2026",
+      "doi": "10.1016/j.actbio.2026.12.039",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43198631/",
+      "topics": [
+        "Prevention",
+        "Biomaterials",
+        "Animal Study"
       ]
     },
     {
@@ -4275,47 +4312,6 @@
         "Mechanism",
         "Surgery",
         "Animal Study",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41273673",
-      "title": "Thoracoscopic Liver Resection Combined with Laparoscopic Pringle Maneuver for Recurrent Tumor with Diaphragmatic Invasion and Intra-Abdominal Adhesions.",
-      "abstract": "Laparoscopic liver resection for tumors located just under the diaphragm at the right posterosuperior segments is technically challenging, especially repeat liver resection, due to severe intra-abdominal adhesions.1 A thoracoscopic-only transdiaphragmatic approach can enable straightforward access to subdiaphragmatic liver tumors, but the absence of hepatic inflow occlusion may lead to increased bleeding risk during liver parenchymal resection.2, 3 In this video presentation, we demonstrate laparoscopy and thoracoscopy cooperative liver resection via transdiaphragmatic approach under the security of a total Pringle maneuver. A man in his 70s had two-time history of laparoscopic resection for liver metastases derived from sigmoid colon cancer, including segmentectomy VII. This time, a third occurrence of liver metastasis appeared around the site of previous resection at the edge of segment VII, and there was suspicion of diaphragm invasion. Severe adhesion was a concern, so we planned laparoscopy and thoracoscopy cooperative liver resection. First, only encirclement of the hepatoduodenal ligament for the total Pringle maneuver could be achieved by laparoscopy, so the thoracoscopic approach was started. The tumor could be easily identified through the diaphragm, and thoracoscopic liver resection was performed safely under the total Pringle maneuver. After liver resection, the diaphragmatic defect was repaired using barbed sutures. The amount of intraoperative bleeding was 420 mL and the operative time was 471 min. The patient was discharged on postoperative day 8 without any complications. R0 resection was pathologically confirmed. This procedure can be a safe and useful option for specific cases.4, 5.",
-      "journal": "Annals of surgical oncology",
-      "issn": "1534-4681",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Nakamura K",
-        "Hayami S",
-        "Miyamoto A",
-        "Hirai Y",
-        "Shimizu A",
-        "Kitahata Y",
-        "Takeuchi A",
-        "Motobayashi H",
-        "Matsumoto K",
-        "Nakaya T",
-        "Kawai M"
-      ],
-      "publicationTypes": [
-        "Case Reports",
-        "Journal Article",
-        "Video-Audio Media",
-        "Case Reports"
-      ],
-      "publicationDate": "2026 Mar",
-      "year": "2026",
-      "doi": "10.1245/s10434-025-18727-2",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41273673/",
-      "topics": [
-        "Surgery",
         "Clinical Study"
       ]
     }
