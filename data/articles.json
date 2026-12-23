@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:16:02+00:00",
+  "updatedAt": "2026-12-23T02:10:13+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -111,6 +111,43 @@
       "topics": [
         "Prevention",
         "Biomaterials",
+        "Animal Study",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43226265",
+      "title": "Human umbilical cord mesenchymal stem cells-derived extracellular vesicles exhibit a therapeutic dosage window for methylglyoxal-induced peritoneal fibrosis.",
+      "abstract": "BackgroundPeritoneal fibrosis is a devastating medical complication for patients who undergo peritoneal dialysis. Reactive glucose degradation products and advanced glycation end products lead to pathological accumulation of extracellular matrix and thickening of the submesothelial stromal layer. These changes are often accompanied by the loss of mesothelial cells, capillary neoangiogenesis, and chronic inflammation, resulting in ultrafiltration failure that further compromises the efficiency of peritoneal dialysis. Despite efforts having been made to minimize the occurrence and the severity of peritoneal fibrosis, the therapeutic outcome is far from satisfactory. Extracellular vesicles (EVs) have been shown to mitigate organ fibrosis. In this study, we applied human umbilical cord mesenchymal stem cell-derived EVs (HuMSC-EVs) to treat methylglyoxal-induced peritoneal fibrosis.MethodsBy establishing a methylglyoxal-induced peritoneal fibrosis mouse model, we assessed the therapeutic efficacy of HuMSC-EVs using multidisciplinary approaches, including proteomic analysis, histopathological examination, immunoblotting, and indirect immunofluorescence assay.ResultsOur data confirmed that the content of the EVs was associated with angiogenesis, regulation of wound healing, tissue regeneration, and fibrinolysis, and was responsible for regulating phagocytosis, immune responses, clearing apoptotic bodies, and promoting cellular oxidant detoxification. When peritoneal fibrotic mice were treated with 25 μg of HuMSC-EVs, the mitigating effects were detected and characterized by alleviated abdominal adhesions, preserved peritoneal permeability, reduced mesothelial loss, decreased collagen deposition, and stimulation of neoangiogenesis.ConclusionApplication of MSC-EVs in treating peritoneal fibrosis is effective and low-risk; however, the efficacy window should be taken into consideration in future clinical applications.",
+      "journal": "Peritoneal dialysis international : journal of the International Society for Peritoneal Dialysis",
+      "issn": "1718-4304",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Tung L",
+        "Chien CJ",
+        "Cheng HP",
+        "Wei YS",
+        "Yang YY",
+        "Hsu CL",
+        "Lin SL",
+        "Chen YT",
+        "Tsai PS"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 22",
+      "year": "2026",
+      "doi": "10.1177/08968608261514991",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43226265/",
+      "topics": [
+        "Mechanism",
         "Animal Study",
         "Clinical Study"
       ]
@@ -847,6 +884,39 @@
       "year": "2026",
       "doi": "10.1002/jcu.70389",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42861479/",
+      "topics": [
+        "Surgery",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43224201",
+      "title": "Acute small-bowel volvulus following magnesium sulfate bowel preparation in an adult with situs inversus totalis: a case report.",
+      "abstract": "Situs inversus totalis (SIT) is a rare congenital laterality disorder characterized by mirror-image transposition of the thoracic and abdominal organs. Although most affected individuals remain asymptomatic, associated abnormalities of intestinal rotation or fixation may predispose selected patients to obstruction or volvulus. Adult presentations are uncommon and may be difficult to recognize because symptoms are often nonspecific and mirror-image anatomy complicates clinical and radiologic interpretation. A 61-year-old woman with SIT and a more than 40-year history of recurrent abdominal pain and constipation developed sudden severe abdominal pain within hours of ingesting magnesium sulfate for colonoscopy preparation. Computed tomography demonstrated small-bowel dilation, a transition point, mesenteric congestion, and focal mesenteric twisting. Emergency laparoscopic exploration showed visceral inversion, extensive intra-abdominal adhesions, congenitally unfixed bowel segments, and a 360-degree clockwise volvulus involving the ileocecal region and small-bowel mesenteric root. The operation was completed through an approximately 8-cm periumbilical midline incision, with detorsion, adhesiolysis, open bowel decompression with evacuation of fecal contents, bowel arrangement, and fixation of the ileocecal region and descending colon to the left abdominal wall. Recovery was uneventful. This case highlights the diagnostic challenge of acute volvulus in an adult with SIT and abnormal intestinal fixation. The close temporal association with magnesium sulfate bowel preparation raises the possibility that rapid osmotic fluid accumulation and altered intestinal activity acted as precipitating circumstances in an anatomically vulnerable bowel; however, causality cannot be established from a single case. Severe or persistent abdominal pain during bowel preparation in patients with longstanding unexplained abdominal symptoms or suspected rotational abnormalities should prompt immediate reassessment.",
+      "journal": "BMC gastroenterology",
+      "issn": "1471-230X",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Liu H",
+        "Zhang X",
+        "Song Y",
+        "Mi H",
+        "Yang Z"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Case Reports"
+      ],
+      "publicationDate": "2026 Oct 01",
+      "year": "2026",
+      "doi": "10.1186/s12876-026-05322-2",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43224201/",
       "topics": [
         "Surgery",
         "Clinical Study"
@@ -4234,84 +4304,6 @@
       "topics": [
         "Prevention",
         "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41422183",
-      "title": "Correction: Thoracoscopic Liver Resection Combined with Laparoscopic Pringle Maneuver for Recurrent Tumor with Diaphragmatic Invasion and Intra-Abdominal Adhesions.",
-      "abstract": "",
-      "journal": "Annals of surgical oncology",
-      "issn": "1534-4681",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Nakamura K",
-        "Hayami S",
-        "Miyamoto A",
-        "Hirai Y",
-        "Shimizu A",
-        "Kitahata Y",
-        "Takeuchi A",
-        "Motobayashi H",
-        "Matsumoto K",
-        "Nakaya T",
-        "Kawai M"
-      ],
-      "publicationTypes": [
-        "Published Erratum"
-      ],
-      "publicationDate": "2026 Mar",
-      "year": "2026",
-      "doi": "10.1245/s10434-025-18913-2",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41422183/",
-      "topics": [
-        "Surgery"
-      ]
-    },
-    {
-      "pmid": "41388685",
-      "title": "A Multifunctional Bilayer Hydrogel for Effective Pancreatic Fistula Prevention and Post-Surgical Adhesion Control.",
-      "abstract": "Despite remarkable advancements in hydrogel-based medical applications in recent years, their clinical translation for pancreatic fistula management remains challenging owing to the moist surgical environment and complex post-pancreatectomy pathophysiology. To address the clinical need for reliable wet-adhesion materials to prevent postoperative pancreatic fistula after distal pancreatectomy (DP-POPF) and postoperative adhesive intestinal obstruction, we developed an asymmetric bilayer hydrogel (BH) patch that integrates an adhesive pancreatic layer (APL) and an anti-adhesion layer (AAL). The APL combines N-hydroxysuccinimide-mediated covalent bonding with xanthan gum-driven interfacial dehydration for robust wet-tissue adhesion, the AAL, composed of poly(sulfobetaine methacrylate)-carboxymethyl chitosan, prevents fibrosis via surface hydration; the BH hydrogel incorporates Ceffe, a cell-free fat extract possessing anti-inflammatory and proangiogenic properties. The BH patch exhibits exceptional mechanical strength, prolonged post-swelling adhesion retention, and enzymatic resistance. In vitro and in vivo studies confirm its outstanding biocompatibility, antibacterial efficacy, and adhesion prevention in rat models. In a DP rat model, the Ceffe@BH group displayed significantly reduced POPF incidence versus the normal saline and hand-sewn anastomosis groups, as demonstrated by reduced drain fluid amylase, attenuated inflammation (↓TNF-α/IL-6), enhanced angiogenesis, and effective adhesion prevention. This suture-free, multifunctional hydrogel presents a standardized solution for POPF with broad potential for wet-tissue surgical applications.",
-      "journal": "Advanced healthcare materials",
-      "issn": "2192-2659",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "She H",
-        "Shao H",
-        "Chen W",
-        "Zhou Y",
-        "Ma J",
-        "Xu Z",
-        "Li J",
-        "Zhou X",
-        "Wu X",
-        "Li H"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Mar",
-      "year": "2026",
-      "doi": "10.1002/adhm.202503972",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41388685/",
-      "topics": [
-        "Prevention",
-        "Biomaterials",
-        "Mechanism",
-        "Surgery",
-        "Animal Study",
         "Clinical Study"
       ]
     }
