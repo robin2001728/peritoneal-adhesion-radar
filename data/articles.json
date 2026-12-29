@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:02:55+00:00",
+  "updatedAt": "2026-12-29T04:11:22+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -506,6 +506,38 @@
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42472477/",
       "topics": [
         "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43248954",
+      "title": "Factors Associated With Blood Transfusion at Cesarean Section: A Retrospective Study.",
+      "abstract": "Background and aim Obstetric hemorrhage is the foremost cause of maternal death worldwide, and cesarean section (CS) is an established risk factor because of intraoperative blood loss requiring transfusion. As CS rates rise, routine cross-matching for all women may strain limited blood supplies, yet local data on the determinants of blood transfusion remain scarce in Pakistan. Accordingly, the primary objective of this study was to identify preoperative factors independently associated with blood transfusion among women undergoing first or repeat CS at a tertiary care hospital in Abbottabad, Pakistan. The secondary objective was to determine the frequency of blood transfusion, and the exploratory objective was to describe intraoperative factors associated with transfusion. Methods This retrospective study was carried out at a tertiary care hospital in Abbottabad, Pakistan. We evaluated hospital records of women who delivered by CS between August 2024 and August 2025, and included 356 eligible women through consecutive sampling. Blood transfusion was defined as the administration of at least one unit of whole blood or packed red blood cells during surgery or within 24 h of surgery. Preoperative anemia was defined as hemoglobin <11 g/dL according to the World Health Organization (WHO). Data were collected via a predefined proforma and analyzed with SPSS version 25 (Armonk, NY: IBM Corp.). Transfused and non-transfused groups were compared using the chi-square or Fisher's exact test, and binary logistic regression including preoperative factors was used to identify variables independently associated with transfusion, with Firth's penalized regression as a sensitivity analysis. Statistical significance was set at p<0.05. Results Of the 356 women, 41 (11.52%) received a blood transfusion, while 315 (88.48%) were not transfused. On initial analysis, blood transfusion was significantly associated with preoperative anemia, placenta previa, emergency CS, parity >2, dense intra-abdominal adhesions, uterine atony, operative duration >60 min, and estimated blood loss >1000 mL (p<0.05). On multivariable analysis, preoperative anemia (adjusted odds ratio {AOR}: 3.60; 95% confidence interval {CI}: 1.64-7.87; p=0.001), placenta previa (AOR: 9.12; 95% CI: 2.46-33.74; p=0.001), and emergency CS (AOR: 2.65; 95% CI: 1.19-5.87; p=0.017) remained independently associated with blood transfusion. Pregnancy-induced hypertension was also associated after adjustment (AOR: 3.70; 95% CI: 1.28-10.73; p=0.016), but this estimate was imprecise and considered exploratory. Age, body mass index, and the number of previous CS showed no significant association after adjustment. Results were consistent in sensitivity analyses. Conclusions Blood transfusion was required in almost one in nine women undergoing CS. Preoperative anemia, placenta previa, and emergency CS were independently associated with transfusion; an association with pregnancy-induced hypertension was also observed but should be considered exploratory. Identifying these factors before or at the time of the decision to operate may help guide targeted blood preparation and the efficient use of blood resources. Larger prospective multicenter studies are needed to confirm these findings.",
+      "journal": "Cureus",
+      "issn": "2168-8184",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Suleman S",
+        "Ehtesham Ul Haq S",
+        "Saboor S",
+        "Hawah H",
+        "Suleman H",
+        "Hassan A"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Nov",
+      "year": "2026",
+      "doi": "10.7759/cureus.120321",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43248954/",
+      "topics": [
+        "Surgery"
       ]
     },
     {
@@ -4270,39 +4302,6 @@
       "doi": "10.1097/RC9.0000000000000165",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41837065/",
       "topics": [
-        "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41707662",
-      "title": "vNOTES retroperitoneal uterosacropexy using the semitendinosus tendon.",
-      "abstract": "The objective of this report is to demonstrate the feasibility of combining the harvested semitendinosus tendon technique (HoTT) technique, originally described laparoscopically, with a retroperitoneal vaginal natural orifice transluminal endoscopic surgery (vNOTES) approach for central compartment prolapse repair. A 55-year-old woman with stage III uterine prolapse underwent native tissue sacropexy using an autologous semitendinosus tendon via the retroperitoneal vNOTES approach. Via a pararectal entry, the longitudinal ligament was identified, and the uterus was fixed to the longitudinal ligament of the sacrum using the semitendinosus tendon. The procedure combined native tissue repair with minimally invasive access through the vaginal route. The result was an anatomically successful prolapse correction without any intraoperative or postoperative complications. The patient recovered well and was discharged after 48 hours. In conclusion, this is the first case to combine vNOTES with the HoTT technique, enabling a minimally invasive, mesh-free, and anatomically precise prolapse repair. vNOTES offers precise dissection and sacral fixation using a vaginal approach. This should lead to fast recovery and reduced postoperative pain. A retroperitoneal approach allows faster operation times and prevents intraperitoneal adhesions. This technique is promising for patients desiring a mesh-free approach. This innovative approach may serve as a promising alternative to conventional techniques in selected patients.",
-      "journal": "Obstetrics & gynecology science",
-      "issn": "2287-8572",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Rüdiger K",
-        "Sarah B",
-        "Julian D",
-        "Dorothea L",
-        "Amadeus H"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Mar",
-      "year": "2026",
-      "doi": "10.5468/ogs.25204",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41707662/",
-      "topics": [
-        "Prevention",
         "Surgery",
         "Clinical Study"
       ]
