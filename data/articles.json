@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:11:22+00:00",
+  "updatedAt": "2026-12-30T02:37:31+00:00",
   "source": "PubMed",
   "language": "English",
   "query": "(\n  \"peritoneal adhesion\"[Title/Abstract] OR \"peritoneal adhesions\"[Title/Abstract]\n  OR \"peritoneal adhesion formation\"[Title/Abstract]\n  OR \"intraperitoneal adhesion\"[Title/Abstract] OR \"intraperitoneal adhesions\"[Title/Abstract]\n  OR \"abdominal adhesion\"[Title/Abstract] OR \"abdominal adhesions\"[Title/Abstract]\n  OR \"intra-abdominal adhesion\"[Title/Abstract] OR \"intra-abdominal adhesions\"[Title/Abstract]\n  OR \"intraabdominal adhesion\"[Title/Abstract] OR \"intraabdominal adhesions\"[Title/Abstract]\n  OR \"postoperative abdominal adhesion\"[Title/Abstract] OR \"postoperative abdominal adhesions\"[Title/Abstract]\n  OR \"postoperative peritoneal adhesion\"[Title/Abstract] OR \"postoperative peritoneal adhesions\"[Title/Abstract]\n  OR (\"Tissue Adhesions\"[MeSH Major Topic] AND \"Peritoneum\"[MeSH Major Topic])\n) AND english[Language]",
@@ -38,6 +38,43 @@
         "Prevention",
         "Biomaterials",
         "Mechanism",
+        "Surgery",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "42962755",
+      "title": "Reoperation Rates and Pain-Related Outcomes following Hysterectomy in Pathologically Confirmed Endometriosis: Impact of Oophorectomy Status.",
+      "abstract": "This study aimed to evaluate how oophorectomy during a hysterectomy for endometriosis impacts reoperation rates and pain-related health care use in a cohort of patients with histopathologically confirmed endometriosis. In this population-based retrospective cohort study, we included 990 cases of pathologically confirmed endometriosis in people aged 19 to 50 years who underwent hysterectomy between 2001 and 2016. The primary outcome was reoperation, and secondary outcomes included physician visits and prescription fills for opioids, oral contraceptive pills, and endometriosis medications from 3 to 12 months after surgery. Kaplan-Meier curves and Cox proportional hazards models were used. Compared with hysterectomy with ovarian conservation, hysterectomy with oophorectomy was associated with lower rates of reoperation (19.2% for hysterectomy with ovarian conservation vs. 13.2% for hysterectomy with unilateral salpingo-oophorectomy and 4.9% for hysterectomy with bilateral salpingo-oophorectomy; adjusted hazard ratio 0.56; 95% CI 0.36-0.88 and adjusted hazard ratio 0.20; 95% CI 0.12-0.35, respectively). Pelvic peritoneal adhesions, recurrence of endometriosis, and endometrioma were the most common reasons for reoperation. No differences were observed between ovarian conservation and bilateral oophorectomy in physician visits or in opioid, oral contraceptive pills, and endometriosis medication dispensations within 3 to 12 months after surgery. Only 67.2% of patients who entered premature surgical menopause filled a hormone replacement therapy prescription. Undergoing hysterectomy with bilateral salpingo-oophorectomy resulted in a lower rate of reoperation in this cohort of patients with pathologically confirmed endometriosis. However, the number of physician visits for endometriosis or pelvic pain and the rate of pain medication prescriptions did not suggest an improvement among patients who underwent hysterectomy with bilateral salpingo-oophorectomy.",
+      "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+      "issn": "2665-9867",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Salmanpour A",
+        "Kaur P",
+        "Long AJ",
+        "Lukey A",
+        "McAlpine JN",
+        "McRae K",
+        "Allaire C",
+        "Kwon JS",
+        "Yong PJ",
+        "Hanley GE"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2027 Jan",
+      "year": "2027",
+      "doi": "10.1016/j.jogc.2026.103562",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42962755/",
+      "topics": [
         "Surgery",
         "Clinical Study"
       ]
@@ -112,6 +149,37 @@
         "Prevention",
         "Biomaterials",
         "Animal Study",
+        "Clinical Study"
+      ]
+    },
+    {
+      "pmid": "43252011",
+      "title": "Adhesive band causing duodenal obstruction mimicking refractory stricture years after gastrostomy tube placement.",
+      "abstract": "Duodenal obstruction due to intra-abdominal adhesions is exceedingly rare. In this case report, we present a 5-year-old patient with a history of gastrostomy tube (G-tube) placement in infancy evaluated for postprandial pain. Upper endoscopy and upper gastrointestinal contrast studies were consistent with duodenal stricture; however, multiple balloon dilations failed to improve symptoms. During exploratory laparoscopy, the patient was found to have a dense adhesive band compressing the proximal duodenum. This case highlights the importance of considering extrinsic compression in pediatric patients with persistent duodenal narrowing, particularly in those with a history of abdominal surgery, to avoid repeated endoscopic interventions and delays in definitive management.",
+      "journal": "JPGN reports",
+      "issn": "2691-171X",
+      "journalMetrics": {
+        "partition": "",
+        "scoreLabel": "",
+        "score": "",
+        "source": "",
+        "year": ""
+      },
+      "authors": [
+        "Patel T",
+        "Pearrow P",
+        "Gonzalez N",
+        "Puri S"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "publicationDate": "2026 Dec 28",
+      "year": "2026",
+      "doi": "10.1002/jpr3.70325",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43252011/",
+      "topics": [
+        "Surgery",
         "Clinical Study"
       ]
     },
@@ -738,43 +806,6 @@
       "topics": [
         "Prevention",
         "Mechanism",
-        "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "42962755",
-      "title": "Reoperation Rates and Pain-Related Outcomes following Hysterectomy in Pathologically Confirmed Endometriosis: Impact of Oophorectomy Status.",
-      "abstract": "This study aimed to evaluate how oophorectomy during a hysterectomy for endometriosis impacts reoperation rates and pain-related health care use in a cohort of patients with histopathologically confirmed endometriosis. In this population-based retrospective cohort study, we included 990 cases of pathologically confirmed endometriosis in people aged 19 to 50 years who underwent hysterectomy between 2001 and 2016. The primary outcome was reoperation, and secondary outcomes included physician visits and prescription fills for opioids, oral contraceptive pills, and endometriosis medications from 3 to 12 months after surgery. Kaplan-Meier curves and Cox proportional hazards models were used. Compared with hysterectomy with ovarian conservation, hysterectomy with oophorectomy was associated with lower rates of reoperation (19.2% for hysterectomy with ovarian conservation vs. 13.2% for hysterectomy with unilateral salpingo-oophorectomy and 4.9% for hysterectomy with bilateral salpingo-oophorectomy; adjusted hazard ratio 0.56; 95% CI 0.36-0.88 and adjusted hazard ratio 0.20; 95% CI 0.12-0.35, respectively). Pelvic peritoneal adhesions, recurrence of endometriosis, and endometrioma were the most common reasons for reoperation. No differences were observed between ovarian conservation and bilateral oophorectomy in physician visits or in opioid, oral contraceptive pills, and endometriosis medication dispensations within 3 to 12 months after surgery. Only 67.2% of patients who entered premature surgical menopause filled a hormone replacement therapy prescription. Undergoing hysterectomy with bilateral salpingo-oophorectomy resulted in a lower rate of reoperation in this cohort of patients with pathologically confirmed endometriosis. However, the number of physician visits for endometriosis or pelvic pain and the rate of pain medication prescriptions did not suggest an improvement among patients who underwent hysterectomy with bilateral salpingo-oophorectomy.",
-      "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
-      "issn": "2665-9867",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Salmanpour A",
-        "Kaur P",
-        "Long AJ",
-        "Lukey A",
-        "McAlpine JN",
-        "McRae K",
-        "Allaire C",
-        "Kwon JS",
-        "Yong PJ",
-        "Hanley GE"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Oct 30",
-      "year": "2026",
-      "doi": "10.1016/j.jogc.2026.103562",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42962755/",
-      "topics": [
         "Surgery",
         "Clinical Study"
       ]
@@ -4267,40 +4298,6 @@
       "year": "2026",
       "doi": "10.47717/turkjsurg.2026.2025-10-29",
       "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41560392/",
-      "topics": [
-        "Surgery",
-        "Clinical Study"
-      ]
-    },
-    {
-      "pmid": "41837065",
-      "title": "Acute small bowel obstruction revealing a rare localization of lymphoma: a case report.",
-      "abstract": "Acute small bowel obstruction (SBO) is a common surgical emergency, often caused by abdominal adhesions. However, tumors, particularly gastrointestinal lymphomas, can also lead to SBO. Although rare, lymphomas present distinct diagnostic and therapeutic challenges. This report discusses a case of SBO secondary to diffuse large B-cell lymphoma (DLBCL). A 40-year-old man with no significant medical history presented with progressive abdominal pain and SBO. Computed tomography imaging revealed circumferential stenosis in the terminal ileum, and surgical exploration identified a 5 cm tumor. The patient underwent a right hemicolectomy including resection of the last two ileal loops, followed by an ileocolostomy. Histopathology confirmed DLBCL, and the patient received postoperative chemotherapy and immunotherapy. He was disease free at 1-year follow-up. Gastrointestinal lymphomas, though uncommon, typically affect the stomach and small intestine. They present with nonspecific symptoms like abdominal pain and malnutrition. Radiologically, circumferential wall thickening may mimic other conditions, complicating diagnosis. Diagnosis relies on histopathology, while staging guides treatment, which may include surgery, chemotherapy, and immunotherapy. Gastrointestinal lymphoma should be considered in SBO cases. Accurate diagnosis via histopathology and immunohistochemistry is crucial for treatment planning. Multidisciplinary management, including surgery and chemotherapy, is key to improving patient outcomes.",
-      "journal": "International journal of surgery case reports",
-      "issn": "2210-2612",
-      "journalMetrics": {
-        "partition": "",
-        "scoreLabel": "",
-        "score": "",
-        "source": "",
-        "year": ""
-      },
-      "authors": [
-        "Medhioub F",
-        "Benasr A",
-        "Tounsi MK",
-        "Bjaoui I",
-        "Triki W",
-        "Bouchoucha S"
-      ],
-      "publicationTypes": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "publicationDate": "2026 Mar",
-      "year": "2026",
-      "doi": "10.1097/RC9.0000000000000165",
-      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41837065/",
       "topics": [
         "Surgery",
         "Clinical Study"
